@@ -1,254 +1,251 @@
 🕘️更新时间,#genre#
-2026-11-29 08:41:02,http://173.208.212.130:8181/720p/cctv1.m3u8$订阅源
+2026-11-30 08:35:48,http://173.208.212.130:8181/1080p/cctv1.m3u8$订阅源
 
 📺央视频道,#genre#
-CCTV1综合,http://173.208.212.130:8181/720p/cctv1.m3u8$订阅源
 CCTV1综合,http://173.208.212.130:8181/1080p/cctv1.m3u8$订阅源
-CCTV1综合,http://38.75.136.137:98/gslb/dsdqpub/cctv1hd.m3u8?auth=testpub$订阅源
+CCTV1综合,http://173.208.212.130:8181/720p/cctv1.m3u8$订阅源
 CCTV1综合,http://192.151.150.154/live/cctv1hd.m3u8$订阅源
-CCTV1综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd$订阅源
-CCTV1综合,http://74.91.26.218:82/live/cctv1hd.m3u8$订阅源
-CCTV1综合,http://173.208.234.146/live/cctv1.m3u8$订阅源
 CCTV1综合,http://204.12.221.218:8181/3m1080p/cctv1.m3u8$订阅源
+CCTV1综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd$订阅源
 CCTV1综合,http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009$订阅源
-CCTV1综合,http://198.204.228.26/live/cctv1hd.m3u8$订阅源
+CCTV1综合,http://sagrad.org:8181/3m1080p/cctv1.m3u8$订阅源
+CCTV1综合,http://173.208.234.146/live/cctv1.m3u8$订阅源
 CCTV1综合,http://113.90.154.189:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV1综合,http://58.56.162.102:4466/newlive/live/hls/1/live.m3u8$订阅源
-CCTV1综合,http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV1综合,http://120.76.248.139/live/bfgd/4200000489.m3u8$订阅源
-CCTV1综合,http://107.150.60.122/live/cctv1hd.m3u8$订阅源
+CCTV1综合,http://60.187.246.195:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV1综合,http://115.57.90.137:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV1综合,http://www.wjyu.top:4022/rtp/233.18.204.52:5140$订阅源
+CCTV1综合,http://liuwenxiaokevin.top:14044/rtp/233.18.204.52:5140$订阅源
+CCTV1综合,http://223.78.65.165:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV1综合,http://hiliu.myds.me:18088/rtp/239.254.96.96:8550$订阅源
+CCTV2财经,http://192.151.150.154/live/cctv2hd.m3u8$订阅源
+CCTV2财经,http://173.208.212.130:8181/720p/cctv2.m3u8$订阅源
 CCTV2财经,http://173.208.212.130:8181/1080p/cctv2.m3u8$订阅源
 CCTV2财经,http://69.30.245.50/live/cctv2.m3u8$订阅源
-CCTV2财经,http://38.75.136.137:98/gslb/dsdqbv/cctv2hd.m3u8?auth=test20251009$订阅源
-CCTV2财经,http://192.151.150.154/live/cctv2hd.m3u8$订阅源
-CCTV2财经,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd$订阅源
-CCTV2财经,http://sagrad.org:8181/3m1080p/cctv2.m3u8$订阅源
 CCTV2财经,http://204.12.221.218:8181/3m1080p/cctv2.m3u8$订阅源
-CCTV2财经,http://173.208.234.146/live/cctv2.m3u8$订阅源
-CCTV2财经,http://104.152.209.49:8181/720p/cctv2.m3u8$订阅源
-CCTV2财经,http://120.76.248.139/live/bfgd/4200000061.m3u8$订阅源
+CCTV2财经,http://74.91.26.218:82/live/cctv2hd.m3u8$订阅源
+CCTV2财经,http://38.75.136.137:98/gslb/dsdqbv/cctv2hd.m3u8?auth=test20251009$订阅源
+CCTV2财经,http://38.75.136.137:98/gslb/dsdqpub/cctv2hd.m3u8?auth=testpub$订阅源
+CCTV2财经,http://198.204.228.26/live/cctv2hd.m3u8$订阅源
 CCTV2财经,http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV2财经,http://183.223.157.33:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV2财经,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226893/1.m3u8?$订阅源
-CCTV2财经,http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw3589111099_-1793408755/ott.mobaibox.com/PLTV/3/224/3221227543/index.m3u8?icpid=3&RTS=1668594088&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3$订阅源
-CCTV2财经,http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8$订阅源
-CCTV3综艺,http://107.150.60.122/live/cctv3hd.m3u8$订阅源
-CCTV3综艺,http://173.208.234.146/live/cctv3.m3u8$订阅源
-CCTV3综艺,http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009$订阅源
-CCTV3综艺,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd$订阅源
+CCTV2财经,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd$订阅源
+CCTV2财经,http://107.150.60.122/live/cctv2hd.m3u8$订阅源
+CCTV2财经,http://104.152.209.49:8181/720p/cctv2.m3u8$订阅源
+CCTV2财经,http://liuwenxiaokevin.top:14044/rtp/233.18.204.68:5140$订阅源
+CCTV2财经,http://hiliu.myds.me:18088/rtp/239.69.1.102:10250$订阅源
 CCTV3综艺,http://173.208.212.130:8181/720p/cctv3.m3u8$订阅源
-CCTV3综艺,http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=testpub$订阅源
-CCTV3综艺,http://198.204.228.26/live/cctv3hd.m3u8$订阅源
 CCTV3综艺,http://173.208.212.130:8181/1080p/cctv3.m3u8$订阅源
-CCTV3综艺,http://69.30.245.50/live/cctv3.m3u8$订阅源
-CCTV3综艺,http://112.27.5.218:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV3综艺,http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV3综艺,http://74.91.26.218:82/live/cctv3hd.m3u8$订阅源
+CCTV3综艺,http://198.204.228.26/live/cctv3hd.m3u8$订阅源
+CCTV3综艺,http://173.208.234.146/live/cctv3.m3u8$订阅源
+CCTV3综艺,http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=testpub$订阅源
+CCTV3综艺,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd$订阅源
+CCTV3综艺,http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009$订阅源
 CCTV3综艺,http://204.12.221.218:8181/3m1080p/cctv3.m3u8$订阅源
-CCTV3综艺,http://120.76.248.139/live/bfgd/4200000062.m3u8$订阅源
-CCTV3综艺,http://221.7.175.154:8445/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV3综艺,http://153.0.171.163:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV3综艺,http://69.30.245.50/live/cctv3.m3u8$订阅源
+CCTV3综艺,http://113.90.154.189:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV3综艺,http://118.193.115.2:9901/tsfile/live/0003_1.m3u8?key=txiptv$订阅源
+CCTV3综艺,http://107.150.60.122/live/cctv3hd.m3u8$订阅源
+CCTV3综艺,http://fuxin.yunjifei.top:999/tsfile/live/0003_1.m3u8?key=txiptv$订阅源
+CCTV3综艺,http://121.57.88.206:898/hls/3/index.m3u8$订阅源
 CCTV4中文国际,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV20.m3u8$订阅源
-CCTV4欧洲,http://t.061899.xyz/tl/tl.php?id=cctv4o$订阅源
-CCTV4美洲,http://t.061899.xyz/tl/tl.php?id=cctv4m$订阅源
-CCTV5+体育赛事,http://110.40.170.5:8890/diai/live_iptv.php?id=6&token=sfjfd78tfk$订阅源
-CCTV5+体育赛事,http://104.152.209.49:8181/720p/cctv5p.m3u8$订阅源
+CCTV5+体育赛事,http://caonima.898757.xyz/l/9YMz_pzZ6xsv8yNmLWw6pI6o5iRJNDDP18qG66Ovg0TxfvStcmetEdBfQiq5DhRE/play$订阅源
+CCTV5+体育赛事,http://107.150.60.122/live/cctv5p.m3u8$订阅源
 CCTV5+体育赛事,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009$订阅源
 CCTV5+体育赛事,http://173.208.234.146/live/cctv5p.m3u8$订阅源
-CCTV5+体育赛事,http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8$订阅源
+CCTV5+体育赛事,http://120.238.94.82:9901/tsfile/live/1030_1.m3u8$订阅源
 CCTV5+体育赛事,http://74.91.26.218:82/live/cctv5phd.m3u8$订阅源
-CCTV5+体育赛事,http://218.13.139.26:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV5+体育赛事,http://110.72.84.44:808/hls/14/index.m3u8$订阅源
-CCTV5+体育赛事,http://120.76.248.139/live/bfgd/4200000246.m3u8$订阅源
-CCTV5+体育赛事,https://www.freetv.top/migu/641886773.m3u8?migutoken=03a1b82e35e58cd89a95034ecb29e77e50493397000ec2b1e4d1ce59af01e6420d6dbc068c8230ec03be3a35a20eed8714e0959e3570a08713a7a2e8d86085eabf8f1aa85744c80c38343988b2$订阅源
-CCTV5+体育赛事,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225603/index.m3u8$订阅源
-CCTV5+体育赛事,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8$订阅源
-CCTV5+体育赛事,http://[2409:8087:1a0a:df::404b]/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221225603/index.m3u8$订阅源
-CCTV5+体育赛事,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?$订阅源
-CCTV5+体育赛事,http://[2409:8087:2001:20:2800:0:df6e:eb26]/ott.mobaibox.com/PLTV/1/224/3221228277/index.m3u8$订阅源
+CCTV5+体育赛事,http://fuxin.yunjifei.top:999/tsfile/live/0016_1.m3u8?key=txiptv$订阅源
+CCTV5+体育赛事,http://mg.cttv.vip/641886773$订阅源
+CCTV5+体育赛事,http://liuwenxiaokevin.top:14044/rtp/233.18.204.67:5140$订阅源
+CCTV5+体育赛事,http://www.wjyu.top:4022/rtp/233.18.204.67:5140$订阅源
+CCTV5+体育赛事,http://hiliu.myds.me:18088/rtp/239.254.96.234:9484$订阅源
+CCTV5+体育赛事,http://sdray.gicp.net:8822/rtp/239.16.20.5:10050$订阅源
+CCTV5+体育赛事,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.87:5146$订阅源
+CCTV5+体育赛事,http://joyznm.i234.me:20000/rtp/239.3.1.130:8004$订阅源
+CCTV5+体育赛事,http://server.juzhijian.com:8822/rtp/239.16.20.5:10050$订阅源
+CCTV5体育,http://198.204.228.26/live/cctv5hd.m3u8$订阅源
 CCTV5体育,http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009$订阅源
 CCTV5体育,http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub$订阅源
-CCTV5体育,http://173.208.234.146/live/cctv5.m3u8$订阅源
 CCTV5体育,http://104.152.209.49:8181/720p/cctv5.m3u8$订阅源
-CCTV5体育,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub$订阅源
 CCTV5体育,http://198.204.228.26/live/cctv5p.m3u8$订阅源
+CCTV5体育,http://fuxin.yunjifei.top:999/tsfile/live/0005_1.m3u8?key=txiptv$订阅源
+CCTV5体育,http://118.193.115.2:9901/tsfile/live/0005_1.m3u8?key=txiptv$订阅源
+CCTV5体育,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub$订阅源
 CCTV5体育,http://113.90.154.189:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV5体育,http://home.scanflove.com:7788/rtp/235.254.198.54:1492$订阅源
 CCTV5体育,http://113.90.154.189:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV5体育,http://221.7.175.154:8445/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV5体育,http://221.7.175.154:8445/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV5体育,http://198.204.228.26/live/cctv5hd.m3u8$订阅源
-CCTV5体育,http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8$订阅源
-CCTV5体育,https://zby.130519.xyz/PLTV/11/224/3221225734/index.m3u8$订阅源
-CCTV5体育,https://www.freetv.top/migu/641886683.m3u8?migutoken=3e5c01f93922de8d1c940fe15bb47349b27e8f7a2e624dde1a83dff3b2a80f58b7624151a3a4d00488edee34f202818557340903382fae02bb754084eb942bd50e59061df36fab62fb5b908903$订阅源
-CCTV5体育,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8$订阅源
-CCTV6电影,http://173.208.212.130:8181/720p/cctv6.m3u8$订阅源
-CCTV6电影,http://173.208.212.130:8181/1080p/cctv6.m3u8$订阅源
+CCTV5体育,http://183.129.255.66:8480/hls/5/index.m3u8$订阅源
+CCTV5体育,http://vpn.famcloud.top:9878/rtp/239.3.1.173:8001$订阅源
+CCTV5体育,http://liuwenxiaokevin.top:14044/rtp/233.18.204.71:5140$订阅源
+CCTV5体育,http://hiliu.myds.me:18088/rtp/239.69.1.123:10376$订阅源
 CCTV6电影,http://204.12.221.218:8181/3m1080p/cctv6.m3u8$订阅源
-CCTV6电影,http://38.75.136.137:98/gslb/dsdqpub/cctv6hd.m3u8?auth=testpub$订阅源
-CCTV6电影,http://198.204.240.250:82/live/cctv6.m3u8$订阅源
+CCTV6电影,http://173.208.212.130:8181/1080p/cctv6.m3u8$订阅源
 CCTV6电影,http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009$订阅源
-CCTV6电影,http://198.204.228.26/live/cctv6hd.m3u8$订阅源
-CCTV6电影,http://192.151.150.154/live/cctv6hd.m3u8$订阅源
+CCTV6电影,http://173.208.212.130:8181/720p/cctv6.m3u8$订阅源
 CCTV6电影,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd$订阅源
-CCTV6电影,http://69.30.245.50/live/cctv6.m3u8$订阅源
-CCTV6电影,http://74.91.26.218:82/live/cctv6hd.m3u8$订阅源
+CCTV6电影,http://198.204.240.250:82/live/cctv6.m3u8$订阅源
 CCTV6电影,http://104.152.209.49:8181/720p/cctv6.m3u8$订阅源
+CCTV6电影,http://118.193.115.2:9901/tsfile/live/0006_1.m3u8?key=txiptv$订阅源
 CCTV6电影,http://113.90.154.189:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV6电影,http://58.56.162.102:4466/newlive/live/hls/7/live.m3u8$订阅源
-CCTV6电影,http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV7国防军事,http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009$订阅源
-CCTV7国防军事,http://38.75.136.137:98/gslb/dsdqpub/cctv7hd.m3u8?auth=testpub$订阅源
-CCTV7国防军事,http://107.150.60.122/live/cctv7hd.m3u8$订阅源
+CCTV6电影,http://fuxin.yunjifei.top:999/tsfile/live/0006_1.m3u8?key=txiptv$订阅源
+CCTV6电影,http://liuwenxiaokevin.top:14044/rtp/233.18.204.72:5140$订阅源
+CCTV6电影,http://107.150.60.122/live/cctv6hd.m3u8$订阅源
+CCTV6电影,http://www.wjyu.top:4022/rtp/233.18.204.72:5140$订阅源
+CCTV6电影,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.171:5146$订阅源
+CCTV6电影,http://183.129.255.66:8480/hls/7/index.m3u8$订阅源
 CCTV7国防军事,http://192.151.150.154/live/cctv7hd.m3u8$订阅源
+CCTV7国防军事,http://38.75.136.137:98/gslb/dsdqpub/cctv7hd.m3u8?auth=testpub$订阅源
+CCTV7国防军事,http://173.208.212.130:8181/1080p/cctv7.m3u8$订阅源
+CCTV7国防军事,http://107.150.60.122/live/cctv7hd.m3u8$订阅源
 CCTV7国防军事,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd$订阅源
-CCTV7国防军事,http://198.204.228.26/live/cctv7hd.m3u8$订阅源
-CCTV7国防军事,http://173.208.234.146/live/cctv7.m3u8$订阅源
-CCTV7国防军事,http://104.152.209.49:8181/720p/cctv7.m3u8$订阅源
+CCTV7国防军事,http://173.208.212.130:8181/720p/cctv7.m3u8$订阅源
+CCTV7国防军事,http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009$订阅源
+CCTV7国防军事,http://69.30.245.50/live/cctv7.m3u8$订阅源
+CCTV7国防军事,http://223.78.65.165:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 CCTV7国防军事,http://74.91.26.218:82/live/cctv7hd.m3u8$订阅源
-CCTV7国防军事,http://110.72.84.44:808/hls/5/index.m3u8$订阅源
-CCTV7国防军事,http://113.90.154.189:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV7国防军事,http://218.13.139.26:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV7国防军事,http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV7国防军事,https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv7_1_td.m3u8$订阅源
-CCTV7国防军事,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?$订阅源
+CCTV7国防军事,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.138:5146$订阅源
+CCTV7国防军事,http://58.56.162.102:4466/newlive/live/hls/8/live.m3u8$订阅源
+CCTV7国防军事,http://nas.lyfkai.cn:19999/rtp/239.69.1.103:10256$订阅源
+CCTV7国防军事,http://liuwenxiaokevin.top:14044/rtp/233.18.204.73:5140$订阅源
+CCTV7国防军事,http://hiliu.myds.me:18088/rtp/239.69.1.103:10256$订阅源
 CCTV8电视剧,http://173.208.212.130:8181/1080p/cctv8.m3u8$订阅源
 CCTV8电视剧,http://204.12.221.218:8181/3m1080p/cctv8.m3u8$订阅源
 CCTV8电视剧,http://198.204.228.26/live/cctv8hd.m3u8$订阅源
 CCTV8电视剧,http://173.208.212.130:8181/720p/cctv8.m3u8$订阅源
-CCTV8电视剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8hd$订阅源
-CCTV8电视剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k$订阅源
-CCTV8电视剧,http://104.152.209.49:8181/720p/cctv8.m3u8$订阅源
-CCTV8电视剧,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub$订阅源
-CCTV8电视剧,http://192.151.150.154/live/cctv8k.m3u8$订阅源
-CCTV8电视剧,http://69.30.245.50/live/cctv8.m3u8$订阅源
-CCTV8电视剧,http://173.208.234.146/live/cctv8.m3u8$订阅源
-CCTV8电视剧,http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009$订阅源
-CCTV8电视剧,http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV8电视剧,http://153.0.171.163:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 CCTV8电视剧,http://38.75.136.137:98/gslb/dsdqpub/cctv8hd.m3u8?auth=testpub$订阅源
+CCTV8电视剧,http://192.151.150.154/live/cctv8k.m3u8$订阅源
+CCTV8电视剧,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub$订阅源
+CCTV8电视剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k$订阅源
+CCTV8电视剧,http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009$订阅源
+CCTV8电视剧,http://69.30.245.50/live/cctv8.m3u8$订阅源
+CCTV8电视剧,http://104.152.209.49:8181/720p/cctv8.m3u8$订阅源
+CCTV8电视剧,http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV8电视剧,http://74.91.26.218:82/live/cctv8hd.m3u8$订阅源
+CCTV8电视剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8hd$订阅源
+CCTV8电视剧,http://fuxin.yunjifei.top:999/tsfile/live/0008_1.m3u8?key=txiptv$订阅源
 CCTV9纪录,http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009$订阅源
 CCTV9纪录,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd$订阅源
-CCTV9纪录,http://173.208.234.146/live/cctv9.m3u8$订阅源
 CCTV9纪录,http://74.91.26.218:82/live/cctv9hd.m3u8$订阅源
-CCTV9纪录,http://104.152.209.49:8181/720p/cctv9.m3u8$订阅源
 CCTV9纪录,http://192.151.150.154/live/cctv9hd.m3u8$订阅源
-CCTV9纪录,http://58.56.162.102:4466/newlive/live/hls/10/live.m3u8$订阅源
-CCTV9纪录,http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub$订阅源
-CCTV9纪录,http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 CCTV9纪录,http://113.90.154.189:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV9纪录,http://221.7.175.154:8445/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV9纪录,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226944/1.m3u8?$订阅源
-CCTV9纪录,http://[2409:8087:2001:20:2800:0:df6e:eb21]/wh7f454c46tw4254168827_1850088835/ott.mobaibox.com/PLTV/3/224/3221228303/index.m3u8?icpid=3&RTS=1668594753&from=40&popid=40&hms_devid=2290&prioritypopid=40&vqe=3$订阅源
-CCTV9纪录,https://xykt-fix.github.io/Y77.m3u8$订阅源
-CCTV9纪录,http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8$订阅源
-CCTV10科教,http://192.151.150.154/live/cctv10hd.m3u8$订阅源
+CCTV9纪录,http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub$订阅源
+CCTV9纪录,http://104.152.209.49:8181/720p/cctv9.m3u8$订阅源
+CCTV9纪录,http://107.150.60.122/live/cctv9hd.m3u8$订阅源
+CCTV9纪录,http://223.78.65.165:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV9纪录,http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+CCTV9纪录,http://118.122.144.115:8888/newlive/live/hls/10/live.m3u8$订阅源
+CCTV9纪录,http://liuwenxiaokevin.top:14044/rtp/233.18.204.75:5140$订阅源
+CCTV9纪录,http://vpn.famcloud.top:9878/rtp/239.3.1.62:8112$订阅源
+CCTV9纪录,http://nas.lyfkai.cn:19999/rtp/239.69.1.104:10262$订阅源
+CCTV9纪录,http://198.204.228.26/live/cctv9hd.m3u8$订阅源
 CCTV10科教,http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009$订阅源
 CCTV10科教,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv10hd$订阅源
+CCTV10科教,http://192.151.150.154/live/cctv10hd.m3u8$订阅源
 CCTV10科教,http://173.208.234.146/live/cctv10.m3u8$订阅源
+CCTV10科教,http://caonima.898757.xyz/l/-ehb6UqOycgwXxwAuolN-dHaWzKY7TGyL98WyYti8XpSDGw0VV0eHyxnJuN57VVr/play$订阅源
 CCTV10科教,http://38.75.136.137:98/gslb/dsdqpub/cctv10hd.m3u8?auth=testpub$订阅源
-CCTV10科教,http://104.152.209.49:8181/720p/cctv10.m3u8$订阅源
-CCTV10科教,http://198.204.228.26/live/cctv10hd.m3u8$订阅源
-CCTV10科教,http://107.150.60.122/live/cctv10hd.m3u8$订阅源
+CCTV10科教,http://27.129.145.110:4433/hls/10/index.m3u8$订阅源
+CCTV10科教,http://222.223.41.27:8888/hls/10/index.m3u8$订阅源
 CCTV10科教,http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV10科教,http://221.7.175.154:8445/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV10科教,http://218.13.139.26:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV10科教,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226937/1.m3u8?$订阅源
-CCTV10科教,http://[2409:8087:2001:20:2800:0:df6e:eb21]/wh7f454c46tw30319478_-185824076/ott.mobaibox.com/PLTV/3/224/3221228286/index.m3u8?icpid=3&RTS=1668594824&from=40&popid=40&hms_devid=2290&prioritypopid=40&vqe=3$订阅源
-CCTV10科教,http://iptv.huuc.edu.cn/hls/cctv10hd.m3u8$订阅源
-CCTV10科教,http://t.061899.xyz/tl/tl.php?id=cctv10$订阅源
-CCTV11戏曲,http://173.208.234.146/live/cctv11.m3u8$订阅源
-CCTV11戏曲,http://192.151.150.154/live/cctv11hd.m3u8$订阅源
-CCTV11戏曲,http://74.91.26.218:82/live/cctv11hd.m3u8$订阅源
-CCTV11戏曲,http://104.152.209.49:8181/720p/cctv11.m3u8$订阅源
-CCTV11戏曲,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009$订阅源
+CCTV10科教,http://58.54.146.106:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV10科教,http://www.wjyu.top:4022/rtp/233.18.204.76:5140$订阅源
+CCTV10科教,http://liuwenxiaokevin.top:14044/rtp/233.18.204.76:5140$订阅源
+CCTV10科教,http://198.204.228.26/live/cctv10hd.m3u8$订阅源
+CCTV10科教,http://hiliu.myds.me:18088/rtp/239.69.1.105:10268$订阅源
+CCTV10科教,http://61.138.99.166:10080/hls/10/index.m3u8$订阅源
 CCTV11戏曲,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv11hd$订阅源
-CCTV11戏曲,http://107.150.60.122/live/cctv11hd.m3u8$订阅源
+CCTV11戏曲,http://192.151.150.154/live/cctv11hd.m3u8$订阅源
+CCTV11戏曲,http://104.152.209.49:8181/720p/cctv11.m3u8$订阅源
+CCTV11戏曲,http://173.208.212.130:8181/1080p/cctv11.m3u8$订阅源
+CCTV11戏曲,http://74.91.26.218:82/live/cctv11hd.m3u8$订阅源
+CCTV11戏曲,http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009$订阅源
+CCTV11戏曲,http://173.208.212.130:8181/720p/cctv11.m3u8$订阅源
+CCTV11戏曲,http://204.12.221.218:8181/3m1080p/cctv11.m3u8$订阅源
 CCTV11戏曲,http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub$订阅源
+CCTV11戏曲,http://107.150.60.122/live/cctv11hd.m3u8$订阅源
 CCTV11戏曲,http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV11戏曲,http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-CCTV11戏曲,http://183.129.255.66:8480/hls/12/index.m3u8$订阅源
-CCTV11戏曲,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226334/1.m3u8?$订阅源
-CCTV11戏曲,http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw105619488_1866436632/ott.mobaibox.com/PLTV/3/224/3221228289/index.m3u8?icpid=3&RTS=1668594900&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3$订阅源
-CCTV11戏曲,http://iptv.huuc.edu.cn/hls/cctv11hd.m3u8$订阅源
-CCTV11戏曲,http://t.061899.xyz/tl/tl.php?id=cctv11$订阅源
+CCTV11戏曲,http://27.129.145.110:4433/hls/11/index.m3u8$订阅源
+CCTV11戏曲,http://222.223.41.27:8888/hls/11/index.m3u8$订阅源
+CCTV11戏曲,http://vpn.famcloud.top:9878/rtp/239.3.1.152:8120$订阅源
+CCTV11戏曲,http://hiliu.myds.me:18088/rtp/239.69.1.154:10560$订阅源
+CCTV12社会与法,http://caonima.898757.xyz/l/XPm90HCqiUa_KVIMn4dYyAE3csYyAAdFB74GyW_B7zFhn6Z7aj6LYRk5j_Cs0t9I/play$订阅源
+CCTV12社会与法,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd$订阅源
 CCTV12社会与法,http://192.151.150.154/live/cctv12hd.m3u8$订阅源
 CCTV12社会与法,http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub$订阅源
-CCTV12社会与法,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd$订阅源
-CCTV12社会与法,http://104.152.209.49:8181/720p/cctv12.m3u8$订阅源
-CCTV12社会与法,http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009$订阅源
 CCTV12社会与法,http://173.208.234.146/live/cctv12.m3u8$订阅源
-CCTV12社会与法,http://107.150.60.122/live/cctv12hd.m3u8$订阅源
-CCTV12社会与法,http://221.7.175.154:8445/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV12社会与法,http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009$订阅源
+CCTV12社会与法,http://104.152.209.49:8181/720p/cctv12.m3u8$订阅源
 CCTV12社会与法,http://113.90.154.189:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV12社会与法,http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-CCTV12社会与法,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226942/1.m3u8?$订阅源
-CCTV12社会与法,http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw185877003_-533945400/ott.mobaibox.com/PLTV/3/224/3221228401/index.m3u8?icpid=3&RTS=1668594980&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3$订阅源
-CCTV12社会与法,http://iptv.huuc.edu.cn/hls/cctv12hd.m3u8$订阅源
-CCTV12社会与法,http://t.061899.xyz/tl/tl.php?id=cctv12$订阅源
-CCTV12社会与法,https://zby.130519.xyz/PLTV/11/224/3221226103/index.m3u8$订阅源
+CCTV12社会与法,http://218.13.139.26:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV12社会与法,http://58.54.146.106:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV12社会与法,http://74.91.26.218:82/live/cctv12hd.m3u8$订阅源
+CCTV12社会与法,http://60.187.246.195:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV12社会与法,http://27.129.145.110:4433/hls/12/index.m3u8$订阅源
+CCTV12社会与法,http://vpn.famcloud.top:9878/rtp/239.3.1.64:8124$订阅源
+CCTV12社会与法,http://107.150.60.122/live/cctv12hd.m3u8$订阅源
+CCTV13新闻,http://caonima.898757.xyz/l/_Ef_E0hhyjReSqnwNnvxlixTGJDlsmN0qT9L8IAOXdOdTIc9AJHKNR6PpRj_0MRO/play$订阅源
 CCTV13新闻,http://192.151.150.154/live/cctv13hd.m3u8$订阅源
 CCTV13新闻,http://173.208.234.146/live/cctv13.m3u8$订阅源
-CCTV13新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd$订阅源
+CCTV13新闻,http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009$订阅源
+CCTV13新闻,http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub$订阅源
+CCTV13新闻,http://107.150.60.122/live/cctv13hd.m3u8$订阅源
 CCTV13新闻,http://104.152.209.49:8181/720p/cctv13.m3u8$订阅源
 CCTV13新闻,http://74.91.26.218:82/live/cctv13hd.m3u8$订阅源
-CCTV13新闻,http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009$订阅源
-CCTV13新闻,http://198.204.228.26/live/cctv13hd.m3u8$订阅源
-CCTV13新闻,http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub$订阅源
-CCTV13新闻,http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 CCTV13新闻,http://113.90.154.189:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV13新闻,http://218.13.139.26:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV13新闻,http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV13新闻,http://cfss.cc/cdn/dy/cctv_video.flv$订阅源
-CCTV13新闻,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226316/1.m3u8?$订阅源
-CCTV13新闻,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
-CCTV14少儿,http://173.208.212.130:8181/720p/cctv14.m3u8$订阅源
-CCTV14少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd$订阅源
-CCTV14少儿,http://173.208.212.130:8181/1080p/cctv14.m3u8$订阅源
-CCTV14少儿,http://192.151.150.154/live/cctv14hd.m3u8$订阅源
-CCTV14少儿,http://74.91.26.218:82/live/cctv14hd.m3u8$订阅源
-CCTV14少儿,http://173.208.234.146/live/cctv14.m3u8$订阅源
-CCTV14少儿,http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009$订阅源
-CCTV14少儿,http://sagrad.org:8181/3m1080p/cctv14.m3u8$订阅源
+CCTV13新闻,http://183.129.255.66:8480/hls/14/index.m3u8$订阅源
+CCTV13新闻,http://lbyjlt.vv5678.cn:8880/rtp/239.253.43.196:5146$订阅源
+CCTV13新闻,http://222.223.41.27:8888/hls/13/index.m3u8$订阅源
+CCTV13新闻,http://58.54.146.106:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV13新闻,http://liuwenxiaokevin.top:14044/rtp/233.18.204.79:5140$订阅源
+CCTV13新闻,http://server.juzhijian.com:8822/rtp/239.16.20.13:10130$订阅源
 CCTV14少儿,http://204.12.221.218:8181/3m1080p/cctv14.m3u8$订阅源
-CCTV14少儿,http://104.152.209.49:8181/720p/cctv14.m3u8$订阅源
+CCTV14少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd$订阅源
 CCTV14少儿,http://107.150.60.122/live/cctv14hd.m3u8$订阅源
-CCTV14少儿,http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV14少儿,http://218.13.139.26:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV14少儿,http://74.91.26.218:82/live/cctv14hd.m3u8$订阅源
+CCTV14少儿,http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009$订阅源
+CCTV14少儿,http://192.151.150.154/live/cctv14hd.m3u8$订阅源
+CCTV14少儿,http://173.208.234.146/live/cctv14.m3u8$订阅源
 CCTV14少儿,http://198.204.228.26/live/cctv14hd.m3u8$订阅源
-CCTV14少儿,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?$订阅源
-CCTV15音乐,http://192.151.150.154/live/cctv15hd.m3u8$订阅源
+CCTV14少儿,http://sagrad.org:8181/3m1080p/cctv14.m3u8$订阅源
+CCTV14少儿,http://173.208.212.130:8181/1080p/cctv14.m3u8$订阅源
+CCTV14少儿,http://173.208.212.130:8181/720p/cctv14.m3u8$订阅源
+CCTV14少儿,http://104.152.209.49:8181/720p/cctv14.m3u8$订阅源
+CCTV14少儿,http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV14少儿,http://222.223.41.27:8888/hls/14/index.m3u8$订阅源
+CCTV14少儿,http://222.169.85.8:9901/tsfile/live/0014_1.m3u8$订阅源
 CCTV15音乐,http://173.208.212.130:8181/1080p/cctv15.m3u8$订阅源
-CCTV15音乐,http://sagrad.org:8181/3m1080p/cctv15.m3u8$订阅源
+CCTV15音乐,http://192.151.150.154/live/cctv15hd.m3u8$订阅源
 CCTV15音乐,http://173.208.212.130:8181/720p/cctv15.m3u8$订阅源
-CCTV15音乐,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd$订阅源
-CCTV15音乐,http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009$订阅源
-CCTV15音乐,http://173.208.234.146/live/cctv15.m3u8$订阅源
 CCTV15音乐,http://204.12.221.218:8181/3m1080p/cctv15.m3u8$订阅源
+CCTV15音乐,http://198.204.228.26/live/cctv15hd.m3u8$订阅源
+CCTV15音乐,http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009$订阅源
+CCTV15音乐,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd$订阅源
+CCTV15音乐,http://38.75.136.137:98/gslb/dsdqpub/cctv15hd.m3u8?auth=testpub$订阅源
 CCTV15音乐,http://104.152.209.49:8181/720p/cctv15.m3u8$订阅源
-CCTV15音乐,http://74.91.26.218:82/live/cctv15hd.m3u8$订阅源
-CCTV15音乐,http://218.13.139.26:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV15音乐,http://107.150.60.122/live/cctv15hd.m3u8$订阅源
+CCTV15音乐,http://222.223.41.27:8888/hls/15/index.m3u8$订阅源
 CCTV15音乐,http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV15音乐,https://zby.130519.xyz/PLTV/11/224/3221226147/index.m3u8$订阅源
-CCTV15音乐,https://www.freetv.top/migu/673168223.m3u8?migutoken=4e8d5766579c6bef231494cabd07e5b49d965804790214280c9791e4c331fd90311cb62ea43d3a1899229bfa57be4afe5a567b32a6b78153fc9a9801e28a39435e078b48c211e71d6083519be4$订阅源
-CCTV15音乐,http://[2409:8087:1a01:df::4033]:80/TVOD/88888888/224/3221226127/main.m3u8$订阅源
+CCTV15音乐,http://183.129.255.66:8480/hls/16/index.m3u8$订阅源
+CCTV15音乐,http://74.91.26.218:82/live/cctv15hd.m3u8$订阅源
+CCTV15音乐,http://118.193.115.2:9901/tsfile/live/0015_1.m3u8?key=txiptv$订阅源
 CCTV17农业农村,https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
+CCTV17农业农村,http://caonima.898757.xyz/l/VMK-Ldtd5s0Sq3ERKpevyFuEAQkHrreg-dfmNlHzS1CrzwIfvCVPQMjUbDSzrxnb/play$订阅源
 CCTV17农业农村,https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
-CCTV17农业农村,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd$订阅源
 CCTV17农业农村,http://192.151.150.154/live/cctv17hd.m3u8$订阅源
-CCTV17农业农村,http://198.204.228.26/live/cctv17hd.m3u8$订阅源
-CCTV17农业农村,http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009$订阅源
-CCTV17农业农村,http://104.152.209.49:8181/720p/cctv17.m3u8$订阅源
+CCTV17农业农村,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd$订阅源
 CCTV17农业农村,http://173.208.234.146/live/cctv17.m3u8$订阅源
-CCTV17农业农村,http://74.91.26.218:82/live/cctv17hd.m3u8$订阅源
+CCTV17农业农村,http://104.152.209.49:8181/720p/cctv17.m3u8$订阅源
+CCTV17农业农村,http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009$订阅源
+CCTV17农业农村,http://107.150.60.122/live/cctv17hd.m3u8$订阅源
 CCTV17农业农村,http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 CCTV17农业农村,http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV17农业农村,http://107.150.60.122/live/cctv17hd.m3u8$订阅源
-CCTV17农业农村,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8?$订阅源
-CCTV17农业农村,http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw483903016_-67353299/ott.mobaibox.com/PLTV/3/224/3221228407/index.m3u8?icpid=3&RTS=1668595278&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3$订阅源
-CCTV17农业农村,http://t.061899.xyz/tl/tl.php?id=cctv17$订阅源
+CCTV17农业农村,http://liuwenxiaokevin.top:14044/rtp/233.18.204.83:5140$订阅源
+CCTV17农业农村,http://222.169.85.8:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV17农业农村,http://www.wjyu.top:4022/rtp/233.18.204.83:5140$订阅源
+CCTV17农业农村,http://vpn.famcloud.top:9878/rtp/239.3.1.151:8144$订阅源
 CCTV-1 综合,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?$订阅源
 CCTV-1 综合,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001022/index.m3u8$订阅源
 CCTV-1 综合,http://iptv.huuc.edu.cn/hls/cctv1hd.m3u8$订阅源
-CCTV-1 综合,http://t.061899.xyz/tl/tl.php?id=cctv1$订阅源
 CCTV-1 综合,https://zby.130519.xyz/PLTV/11/224/3221225673/index.m3u8$订阅源
 CCTV-1 综合,https://zby.130519.xyz/PLTV/11/224/3221225723/index.m3u8$订阅源
 CCTV-1 综合,https://zby.130519.xyz/PLTV/11/224/3221225770/index.m3u8$订阅源
@@ -260,10 +257,10 @@ CCTV-1 综合,http://b.xiongnas.top:8888/rtp/239.3.1.129:8008$订阅源
 CCTV-1 综合,http://www.huijie5421.cn:8800/rtp/239.49.8.19:9614$订阅源
 CCTV-1 综合,http://0000505.xyz:8888/rtp/239.76.253.151:9000$订阅源
 CCTV-1 综合,http://a.xiongnas.top:8888/rtp/239.3.1.129:8008$订阅源
+CCTV-1 综合,http://x1x.bid:5146/rtp/239.3.1.129:8008$订阅源
 CCTV-2 财经,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226893/1.m3u8?$订阅源
 CCTV-2 财经,http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw3589111099_-1793408755/ott.mobaibox.com/PLTV/3/224/3221227543/index.m3u8?icpid=3&RTS=1668594088&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3$订阅源
 CCTV-2 财经,http://iptv.huuc.edu.cn/hls/cctv2hd.m3u8$订阅源
-CCTV-2 财经,http://t.061899.xyz/tl/tl.php?id=cctv2$订阅源
 CCTV-2 财经,https://zby.130519.xyz/PLTV/11/224/3221226122/index.m3u8$订阅源
 CCTV-2 财经,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001220/index.m3u8$订阅源
 CCTV-2 财经,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8$订阅源
@@ -275,10 +272,10 @@ CCTV-2 财经,http://0000505.xyz:8888/rtp/239.76.253.152:9000$订阅源
 CCTV-2 财经,http://0000505.xyz:8888/rtp/239.76.246.152:1234$订阅源
 CCTV-2 财经,http://a.xiongnas.top:8888/rtp/239.3.1.60:8084$订阅源
 CCTV-2 财经,https://epg.pw/stream/f86540c126a751cc707e3805911549bd077fb5a7f0f53a824212d75addea3747.m3u8$订阅源
+CCTV-2 财经,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/cctv2$订阅源
 CCTV-3 综艺,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226471/1.m3u8?$订阅源
 CCTV-3 综艺,http://[2409:8087:2001:20:2800:0:df6e:eb20]/ott.mobaibox.com/PLTV/4/224/3221228499/index.m3u8$订阅源
 CCTV-3 综艺,http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8$订阅源
-CCTV-3 综艺,http://t.061899.xyz/tl/tl.php?id=cctv3$订阅源
 CCTV-3 综艺,https://zby.130519.xyz/PLTV/11/224/3221225766/index.m3u8$订阅源
 CCTV-3 综艺,https://zby.130519.xyz/PLTV/11/224/3221226165/index.m3u8$订阅源
 CCTV-3 综艺,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001186/index.m3u8$订阅源
@@ -290,28 +287,28 @@ CCTV-3 综艺,http://www.huijie5421.cn:8800/rtp/239.49.8.74:8000$订阅源
 CCTV-3 综艺,http://0000505.xyz:8888/rtp/239.76.253.153:9000$订阅源
 CCTV-3 综艺,http://0000505.xyz:8888/rtp/239.76.246.153:1234$订阅源
 CCTV-3 综艺,http://a.xiongnas.top:8888/rtp/239.3.1.172:8001$订阅源
-CCTV-4 中文国际,http://192.151.150.154/live/cctv4k.m3u8$订阅源
-CCTV-4 中文国际,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k$订阅源
-CCTV-4 中文国际,http://104.152.209.49:8181/720p/cctv4.m3u8$订阅源
-CCTV-4 中文国际,http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub$订阅源
-CCTV-4 中文国际,http://38.75.136.137:98/gslb/dsdqbv/cctv4hd.m3u8?auth=test20251009$订阅源
-CCTV-4 中文国际,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4hd$订阅源
-CCTV-4 中文国际,http://192.151.150.154/live/cctv4hd.m3u8$订阅源
-CCTV-4 中文国际,http://173.208.212.130:8181/1080p/cctv4.m3u8$订阅源
-CCTV-4 中文国际,http://173.208.212.130:8181/720p/cctv4.m3u8$订阅源
+CCTV-3 综艺,https://stream1.freetv.fun/33711cece64c9077907fa3caea452361f539772402550ca53ae2c9b00a3211b3.m3u8$订阅源
 CCTV-4 中文国际,http://198.204.228.26/live/cctv4hd.m3u8$订阅源
-CCTV-4 中文国际,http://69.30.245.50/live/cctv4.m3u8$订阅源
+CCTV-4 中文国际,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k$订阅源
+CCTV-4 中文国际,http://192.151.150.154/live/cctv4k.m3u8$订阅源
+CCTV-4 中文国际,http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub$订阅源
 CCTV-4 中文国际,http://38.75.136.137:98/gslb/dsdqpub/cctv4hd.m3u8?auth=testpub$订阅源
-CCTV-4 中文国际,http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-CCTV-4 中文国际,http://58.56.162.102:4466/newlive/live/hls/4/live.m3u8$订阅源
-CCTV-4 中文国际,http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+CCTV-4 中文国际,http://107.150.60.122/live/cctv4hd.m3u8$订阅源
+CCTV-4 中文国际,http://173.208.212.130:8181/720p/cctv4.m3u8$订阅源
+CCTV-4 中文国际,http://173.208.212.130:8181/1080p/cctv4.m3u8$订阅源
+CCTV-4 中文国际,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4hd$订阅源
+CCTV-4 中文国际,http://69.30.245.50/live/cctv4.m3u8$订阅源
+CCTV-4 中文国际,http://74.91.26.218:82/live/cctv4hd.m3u8$订阅源
+CCTV-4 中文国际,http://38.75.136.137:98/gslb/dsdqbv/cctv4hd.m3u8?auth=test20251009$订阅源
+CCTV-4 中文国际,http://liuwenxiaokevin.top:14044/rtp/233.18.204.70:5140$订阅源
+CCTV-4 中文国际,http://www.wjyu.top:4022/rtp/233.18.204.70:5140$订阅源
+CCTV-4 中文国际,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.78:5146$订阅源
 CCTV-5 体育,http://iptv.huuc.edu.cn/hls/cctv5hd.m3u8$订阅源
 CCTV-5 体育,https://zby.130519.xyz/PLTV/11/224/3221225734/index.m3u8$订阅源
 CCTV-5 体育,https://www.freetv.top/migu/641886683.m3u8?migutoken=3e5c01f93922de8d1c940fe15bb47349b27e8f7a2e624dde1a83dff3b2a80f58b7624151a3a4d00488edee34f202818557340903382fae02bb754084eb942bd50e59061df36fab62fb5b908903$订阅源
 CCTV-5 体育,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8$订阅源
 CCTV-5 体育,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226469/1.m3u8?$订阅源
 CCTV-5 体育,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001187/index.m3u8$订阅源
-CCTV-5 体育,http://t.061899.xyz/tl/tl.php?id=cctv5$订阅源
 CCTV-5 体育,https://zby.130519.xyz/PLTV/11/224/3221226146/index.m3u8$订阅源
 CCTV-5 体育,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8$订阅源
 CCTV-5 体育,https://live.chinacert.cftest5.cn/cnmg/live/641886683$订阅源
@@ -320,6 +317,7 @@ CCTV-5 体育,http://b.xiongnas.top:8888/rtp/239.3.1.173:8001$订阅源
 CCTV-5 体育,http://www.huijie5421.cn:8800/rtp/239.49.8.75:8000$订阅源
 CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.253.155:9000$订阅源
 CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.246.155:1234$订阅源
+CCTV-5 体育,http://0000505.xyz:8888/rtp/239.76.254.214:9000$订阅源
 CCTV-5+ 体育赛事,https://www.freetv.top/migu/641886773.m3u8?migutoken=03a1b82e35e58cd89a95034ecb29e77e50493397000ec2b1e4d1ce59af01e6420d6dbc068c8230ec03be3a35a20eed8714e0959e3570a08713a7a2e8d86085eabf8f1aa85744c80c38343988b2$订阅源
 CCTV-5+ 体育赛事,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225603/index.m3u8$订阅源
 CCTV-5+ 体育赛事,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8$订阅源
@@ -327,7 +325,6 @@ CCTV-5+ 体育赛事,http://[2409:8087:1a0a:df::404b]/ottrrs.hl.chinamobile.com/
 CCTV-5+ 体育赛事,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?$订阅源
 CCTV-5+ 体育赛事,http://[2409:8087:2001:20:2800:0:df6e:eb26]/ott.mobaibox.com/PLTV/1/224/3221228277/index.m3u8$订阅源
 CCTV-5+ 体育赛事,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p$订阅源
-CCTV-5+ 体育赛事,http://t.061899.xyz/tl/tl.php?id=cctv5p$订阅源
 CCTV-5+ 体育赛事,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001334/index.m3u8?virtualDomain=yinhe.live_hls.zte.com$订阅源
 CCTV-5+ 体育赛事,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8$订阅源
 CCTV-5+ 体育赛事,https://live.chinacert.cftest5.cn/cnmg/live/641886773$订阅源
@@ -335,11 +332,11 @@ CCTV-5+ 体育赛事,http://emby.xlangnan.cn:10316/rtp/239.254.200.46:8004$订�
 CCTV-5+ 体育赛事,http://b.xiongnas.top:8888/rtp/239.3.1.130:8004$订阅源
 CCTV-5+ 体育赛事,http://www.huijie5421.cn:8800/rtp/239.49.8.18:9610$订阅源
 CCTV-5+ 体育赛事,http://0000505.xyz:8888/rtp/239.76.246.168:1234$订阅源
+CCTV-5+ 体育赛事,http://0000505.xyz:8888/rtp/239.76.254.215:9000$订阅源
 CCTV-6 电影,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226468/1.m3u8?$订阅源
 CCTV-6 电影,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001188/index.m3u8$订阅源
 CCTV-6 电影,https://live.eac-news.com/CCTV/streams/cctv6.m3u8$订阅源
 CCTV-6 电影,http://iptv.huuc.edu.cn/hls/cctv6hd.m3u8$订阅源
-CCTV-6 电影,http://t.061899.xyz/tl/tl.php?id=cctv6$订阅源
 CCTV-6 电影,https://zby.130519.xyz/PLTV/11/224/3221225741/index.m3u8$订阅源
 CCTV-6 电影,https://zby.130519.xyz/PLTV/11/224/3221226148/index.m3u8$订阅源
 CCTV-6 电影,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8$订阅源
@@ -350,10 +347,10 @@ CCTV-6 电影,http://www.huijie5421.cn:8800/rtp/239.49.8.76:8000$订阅源
 CCTV-6 电影,http://0000505.xyz:8888/rtp/239.76.253.156:9000$订阅源
 CCTV-6 电影,http://0000505.xyz:8888/rtp/239.76.246.156:1234$订阅源
 CCTV-6 电影,http://a.xiongnas.top:8888/rtp/239.3.1.174:8001$订阅源
+CCTV-6 电影,https://stream1.freetv.fun/7bbfe5fb8392af3f4ffdc18217c886d0937de05315ed7980dc17d9578d4411ac.m3u8$订阅源
 CCTV-7 国防军事,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?$订阅源
 CCTV-7 国防军事,http://[2409:8087:2001:20:2800:0:df6e:eb26]/wh7f454c46tw3984282630_1427246842/ott.mobaibox.com/PLTV/3/224/3221228283/index.m3u8?icpid=3&RTS=1668594483&from=40&popid=40&hms_devid=2293&prioritypopid=40&vqe=3$订阅源
 CCTV-7 国防军事,http://iptv.huuc.edu.cn/hls/cctv7hd.m3u8$订阅源
-CCTV-7 国防军事,http://t.061899.xyz/tl/tl.php?id=cctv7$订阅源
 CCTV-7 国防军事,https://zby.130519.xyz/PLTV/11/224/3221225701/index.m3u8$订阅源
 CCTV-7 国防军事,https://zby.130519.xyz/PLTV/11/224/3221226143/index.m3u8$订阅源
 CCTV-7 国防军事,https://zby.130519.xyz/PLTV/11/224/3221226137/index.m3u8$订阅源
@@ -365,10 +362,10 @@ CCTV-7 国防军事,http://b.xiongnas.top:8888/rtp/239.3.1.61:8104$订阅源
 CCTV-7 国防军事,http://www.huijie5421.cn:8800/rtp/239.49.0.126:8000$订阅源
 CCTV-7 国防军事,http://0000505.xyz:8888/rtp/239.76.253.157:9000$订阅源
 CCTV-7 国防军事,http://0000505.xyz:8888/rtp/239.76.246.157:1234$订阅源
+CCTV-7 国防军事,http://a.xiongnas.top:8888/rtp/239.3.1.61:8104$订阅源
 CCTV-8 电视剧,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226485/1.m3u8?$订阅源
 CCTV-8 电视剧,http://[2409:8087:2001:20:2800:0:df6e:eb26]/ott.mobaibox.com/PLTV/4/224/3221228578/index.m3u8$订阅源
 CCTV-8 电视剧,http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8$订阅源
-CCTV-8 电视剧,http://t.061899.xyz/tl/tl.php?id=cctv8$订阅源
 CCTV-8 电视剧,https://zby.130519.xyz/PLTV/11/224/3221225736/index.m3u8$订阅源
 CCTV-8 电视剧,https://zby.130519.xyz/PLTV/11/224/3221226167/index.m3u8$订阅源
 CCTV-8 电视剧,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001189/index.m3u8$订阅源
@@ -380,11 +377,11 @@ CCTV-8 电视剧,http://www.huijie5421.cn:8800/rtp/239.49.8.77:8000$订阅源
 CCTV-8 电视剧,http://0000505.xyz:8888/rtp/239.76.253.158:9000$订阅源
 CCTV-8 电视剧,http://0000505.xyz:8888/rtp/239.76.246.158:1234$订阅源
 CCTV-8 电视剧,http://a.xiongnas.top:8888/rtp/239.3.1.175:8001$订阅源
+CCTV-8 电视剧,https://stream1.freetv.fun/0a41a74a908f871b3e73f9381b831e6bdf23a89efb600e3c5d4532c0a8e7f6e8.m3u8$订阅源
 CCTV-9 纪录,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226944/1.m3u8?$订阅源
 CCTV-9 纪录,http://[2409:8087:2001:20:2800:0:df6e:eb21]/wh7f454c46tw4254168827_1850088835/ott.mobaibox.com/PLTV/3/224/3221228303/index.m3u8?icpid=3&RTS=1668594753&from=40&popid=40&hms_devid=2290&prioritypopid=40&vqe=3$订阅源
 CCTV-9 纪录,https://xykt-fix.github.io/Y77.m3u8$订阅源
 CCTV-9 纪录,http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8$订阅源
-CCTV-9 纪录,http://t.061899.xyz/tl/tl.php?id=cctv9$订阅源
 CCTV-9 纪录,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001237/index.m3u8$订阅源
 CCTV-9 纪录,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8$订阅源
 CCTV-9 纪录,https://live.chinacert.cftest5.cn/cnmg/live/673168140$订阅源
@@ -395,10 +392,10 @@ CCTV-9 纪录,http://0000505.xyz:8888/rtp/239.76.246.159:1234$订阅源
 CCTV-9 纪录,http://0000505.xyz:8888/rtp/239.76.253.159:9000$订阅源
 CCTV-9 纪录,http://a.xiongnas.top:8888/rtp/239.3.1.62:8112$订阅源
 CCTV-9 纪录,https://stream1.freetv.fun/42ec063601b24e5ddb24832e5f5d56c71ca4d52922d298be84bbc21aa7429280.m3u8$订阅源
+CCTV-9 纪录,https://stream1.freetv.fun/3c6125aad8eab2287c7cb76da027f3e9673949eec3709dc9f3fd0e3ae9ab4548.m3u8$订阅源
 CCTV-10 科教,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226937/1.m3u8?$订阅源
 CCTV-10 科教,http://[2409:8087:2001:20:2800:0:df6e:eb21]/wh7f454c46tw30319478_-185824076/ott.mobaibox.com/PLTV/3/224/3221228286/index.m3u8?icpid=3&RTS=1668594824&from=40&popid=40&hms_devid=2290&prioritypopid=40&vqe=3$订阅源
 CCTV-10 科教,http://iptv.huuc.edu.cn/hls/cctv10hd.m3u8$订阅源
-CCTV-10 科教,http://t.061899.xyz/tl/tl.php?id=cctv10$订阅源
 CCTV-10 科教,https://zby.130519.xyz/PLTV/11/224/3221225743/index.m3u8$订阅源
 CCTV-10 科教,https://zby.130519.xyz/PLTV/11/224/3221226169/index.m3u8$订阅源
 CCTV-10 科教,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001238/index.m3u8$订阅源
@@ -410,10 +407,10 @@ CCTV-10 科教,http://www.huijie5421.cn:8800/rtp/239.49.8.54:9818$订阅源
 CCTV-10 科教,http://0000505.xyz:8888/rtp/239.76.253.160:9000$订阅源
 CCTV-10 科教,http://0000505.xyz:8888/rtp/239.76.246.160:1234$订阅源
 CCTV-10 科教,http://a.xiongnas.top:8888/rtp/239.3.1.63:8116$订阅源
+CCTV-10 科教,https://stream1.freetv.fun/6f4489c5bc615294be1c5af5c9abd1f0b3d4e9728da4a010e6385f2ca11facb0.m3u8$订阅源
 CCTV-11 戏曲,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226334/1.m3u8?$订阅源
 CCTV-11 戏曲,http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw105619488_1866436632/ott.mobaibox.com/PLTV/3/224/3221228289/index.m3u8?icpid=3&RTS=1668594900&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3$订阅源
 CCTV-11 戏曲,http://iptv.huuc.edu.cn/hls/cctv11hd.m3u8$订阅源
-CCTV-11 戏曲,http://t.061899.xyz/tl/tl.php?id=cctv11$订阅源
 CCTV-11 戏曲,https://zby.130519.xyz/PLTV/11/224/3221226101/index.m3u8$订阅源
 CCTV-11 戏曲,https://zby.130519.xyz/PLTV/11/224/3221226145/index.m3u8$订阅源
 CCTV-11 戏曲,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001309/index.m3u8$订阅源
@@ -425,10 +422,10 @@ CCTV-11 戏曲,http://www.huijie5421.cn:8800/rtp/239.49.0.127:8000$订阅源
 CCTV-11 戏曲,http://0000505.xyz:8888/rtp/239.76.245.251:1234$订阅源
 CCTV-11 戏曲,http://0000505.xyz:8888/rtp/239.76.252.251:9000$订阅源
 CCTV-11 戏曲,http://a.xiongnas.top:8888/rtp/239.3.1.152:8120$订阅源
+CCTV-11 戏曲,http://x1x.bid:5146/rtp/239.3.1.152:8120$订阅源
 CCTV-12 社会与法,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226942/1.m3u8?$订阅源
 CCTV-12 社会与法,http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw185877003_-533945400/ott.mobaibox.com/PLTV/3/224/3221228401/index.m3u8?icpid=3&RTS=1668594980&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3$订阅源
 CCTV-12 社会与法,http://iptv.huuc.edu.cn/hls/cctv12hd.m3u8$订阅源
-CCTV-12 社会与法,http://t.061899.xyz/tl/tl.php?id=cctv12$订阅源
 CCTV-12 社会与法,https://zby.130519.xyz/PLTV/11/224/3221226103/index.m3u8$订阅源
 CCTV-12 社会与法,https://zby.130519.xyz/PLTV/11/224/3221226126/index.m3u8$订阅源
 CCTV-12 社会与法,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001239/index.m3u8$订阅源
@@ -440,6 +437,7 @@ CCTV-12 社会与法,http://www.huijie5421.cn:8800/rtp/239.49.8.55:9822$订阅�
 CCTV-12 社会与法,http://0000505.xyz:8888/rtp/239.76.246.162:1234$订阅源
 CCTV-12 社会与法,http://0000505.xyz:8888/rtp/239.76.253.162:9000$订阅源
 CCTV-12 社会与法,http://a.xiongnas.top:8888/rtp/239.3.1.64:8124$订阅源
+CCTV-12 社会与法,https://epg.pw/stream/aedb71e61961cd2a5a5b9a8a83b8ae489c9408e6b420593aecb92cc36de628fe.m3u8$订阅源
 CCTV-13 新闻,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226316/1.m3u8?$订阅源
 CCTV-13 新闻,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
 CCTV-13 新闻,http://jwplay.hebyun.com.cn/live/cctv13/1500k/tzwj_video.m3u8$订阅源
@@ -447,7 +445,6 @@ CCTV-13 新闻,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/in
 CCTV-13 新闻,http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw259647455_-1559913959/ott.mobaibox.com/PLTV/3/224/3221228224/index.m3u8?icpid=3&RTS=1668595054&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
 CCTV-13 新闻,http://go.bkpcp.top/mg/cctv13$订阅源
 CCTV-13 新闻,http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8$订阅源
-CCTV-13 新闻,http://t.061899.xyz/tl/tl.php?id=cctv13$订阅源
 CCTV-13 新闻,https://zby.130519.xyz/PLTV/11/224/3221226128/index.m3u8$订阅源
 CCTV-13 新闻,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001328/index.m3u8$订阅源
 CCTV-13 新闻,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226571/index.m3u8$订阅源
@@ -455,11 +452,11 @@ CCTV-13 新闻,https://live.chinacert.cftest5.cn/cnmg/live/608807423$订阅源
 CCTV-13 新闻,http://emby.xlangnan.cn:10316/rtp/239.254.200.9:8264$订阅源
 CCTV-13 新闻,http://b.xiongnas.top:8888/rtp/239.3.1.124:8128$订阅源
 CCTV-13 新闻,http://www.huijie5421.cn:8800/rtp/239.49.8.109:8000$订阅源
+CCTV-13 新闻,http://0000505.xyz:8888/rtp/239.76.253.93:9000$订阅源
 CCTV-14 少儿,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?$订阅源
 CCTV-14 少儿,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14 少儿,http://[2409:8087:2001:20:2800:0:df6e:eb22]/wh7f454c46tw340147088_1594094424/ott.mobaibox.com/PLTV/3/224/3221228292/index.m3u8?icpid=3&RTS=1668595134&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3$订阅源
 CCTV-14 少儿,http://iptv.huuc.edu.cn/hls/cctv14hd.m3u8$订阅源
-CCTV-14 少儿,http://t.061899.xyz/tl/tl.php?id=cctv14$订阅源
 CCTV-14 少儿,https://zby.130519.xyz/PLTV/11/224/3221225738/index.m3u8$订阅源
 CCTV-14 少儿,https://zby.130519.xyz/PLTV/11/224/3221226150/index.m3u8$订阅源
 CCTV-14 少儿,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001240/index.m3u8$订阅源
@@ -470,13 +467,13 @@ CCTV-14 少儿,http://b.xiongnas.top:8888/rtp/239.3.1.65:8132$订阅源
 CCTV-14 少儿,http://www.huijie5421.cn:8800/rtp/239.49.8.56:9826$订阅源
 CCTV-14 少儿,http://a.xiongnas.top:8888/rtp/239.3.1.65:8132$订阅源
 CCTV-14 少儿,https://cdn16.123.rr.kg/163189/cctv14$订阅源
+CCTV-14 少儿,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/cctv14$订阅源
 CCTV-15 音乐,https://zby.130519.xyz/PLTV/11/224/3221226147/index.m3u8$订阅源
 CCTV-15 音乐,https://www.freetv.top/migu/673168223.m3u8?migutoken=4e8d5766579c6bef231494cabd07e5b49d965804790214280c9791e4c331fd90311cb62ea43d3a1899229bfa57be4afe5a567b32a6b78153fc9a9801e28a39435e078b48c211e71d6083519be4$订阅源
 CCTV-15 音乐,http://[2409:8087:1a01:df::4033]:80/TVOD/88888888/224/3221226127/main.m3u8$订阅源
 CCTV-15 音乐,http://[2409:8087:1a0a:df::404b]/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221225601/index.m3u8$订阅源
 CCTV-15 音乐,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?$订阅源
 CCTV-15 音乐,http://[2409:8087:2001:20:2800:0:df6e:eb22]/wh7f454c46tw434828587_188325560/ott.mobaibox.com/PLTV/3/224/3221228404/index.m3u8?icpid=3&RTS=1668595229&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3$订阅源
-CCTV-15 音乐,http://t.061899.xyz/tl/tl.php?id=cctv15$订阅源
 CCTV-15 音乐,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001338/index.m3u8$订阅源
 CCTV-15 音乐,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8$订阅源
 CCTV-15 音乐,https://live.chinacert.cftest5.cn/cnmg/live/673168223$订阅源
@@ -485,9 +482,9 @@ CCTV-15 音乐,http://b.xiongnas.top:8888/rtp/239.3.1.153:8136$订阅源
 CCTV-15 音乐,http://www.huijie5421.cn:8800/rtp/239.49.0.128:8000$订阅源
 CCTV-15 音乐,http://0000505.xyz:8888/rtp/239.76.252.252:9000$订阅源
 CCTV-15 音乐,http://a.xiongnas.top:8888/rtp/239.3.1.153:8136$订阅源
+CCTV-15 音乐,http://x1x.bid:5146/rtp/239.3.1.153:8136$订阅源
 CCTV-17 农业农村,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226318/1.m3u8?$订阅源
 CCTV-17 农业农村,http://[2409:8087:2001:20:2800:0:df6e:eb23]/wh7f454c46tw483903016_-67353299/ott.mobaibox.com/PLTV/3/224/3221228407/index.m3u8?icpid=3&RTS=1668595278&from=40&popid=40&hms_devid=2291&prioritypopid=40&vqe=3$订阅源
-CCTV-17 农业农村,http://t.061899.xyz/tl/tl.php?id=cctv17$订阅源
 CCTV-17 农业农村,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001241/index.m3u8$订阅源
 CCTV-17 农业农村,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8$订阅源
 CCTV-17 农业农村,https://live.chinacert.cftest5.cn/cnmg/live/673168256$订阅源
@@ -500,15 +497,9 @@ CCTV-17 农业农村,http://a.xiongnas.top:8888/rtp/239.3.1.151:8144$订阅源
 CCTV-17 农业农村,http://x1x.bid:5146/rtp/239.3.1.151:8144$订阅源
 CCTV-17 农业农村,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/cctv17$订阅源
 CCTV-17 农业农村,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/673168256$订阅源
-CCTV- 娱乐,https://m.italkbbtv.com/live/6a018984edb269311e00a185$订阅源
-CCTV-中学生,http://t.061899.xyz/tl/tl.php?id=zxs$订阅源
-CCTV-卫生健康,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wsjk$订阅源
-CCTV-卫生健康,http://204.12.221.218:8181/3m1080p/wsjk.m3u8$订阅源
+CCTV-17 农业农村,https://ysp.lml1971.ccwu.cc/cctv17/playlist.m3u8$订阅源
 CCTV-卫生健康,http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub$订阅源
-CCTV-卫生健康,http://173.208.212.130:8181/720p/wsjk.m3u8$订阅源
-CCTV-卫生健康,http://107.150.60.122/live/wsjk.m3u8$订阅源
 CCTV-卫生健康,http://nas.hssvm.com:8888/udp/225.1.1.210:5002$订阅源
-CCTV中学生,http://t.061899.xyz/tl/tl.php?id=zxs$订阅源
 CCTV卫生健康,http://nas.hssvm.com:8888/udp/225.1.1.210:5002$订阅源
 CGTN俄语,https://0472.org/hls/cgtne.m3u8$订阅源
 CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8$订阅源
@@ -519,7 +510,6 @@ CGTN英语,https://0472.org/hls/cgtn.m3u8$订阅源
 CGTN英语,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001024/index.m3u8?virtualDomain=yinhe.live_hls.zte.com$订阅源
 CGTN英语,http://iptv.huuc.edu.cn/hls/cgtnhd.m3u8$订阅源
 CGTN英语,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8$订阅源
-CGTN英语,http://t.061899.xyz/tl/tl.php?id=cgtn$订阅源
 CGTN英语,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001058/index.m3u8$订阅源
 CGTN西班牙语,https://0472.org/hls/cgtnx.m3u8$订阅源
 CGTN西班牙语,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002716/index.m3u8?virtualDomain=yinhe.live_hls.zte.com$订阅源
@@ -528,38 +518,37 @@ CGTN西班牙语,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch000000909900
 东南卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=19&token=sfjfd78tfk$订阅源
 东南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dnwshd$订阅源
 东南卫视,http://192.151.150.154/live/dnwshd.m3u8$订阅源
-东南卫视,http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub$订阅源
+东南卫视,http://sagrad.org:8181/3m1080p/dnws.m3u8$订阅源
 东南卫视,http://204.12.221.218:8181/3m1080p/dnws.m3u8$订阅源
+东南卫视,http://107.150.60.122/live/dnwshd.m3u8$订阅源
 东南卫视,http://198.204.228.26/live/dnwshd.m3u8$订阅源
+东南卫视,http://38.75.136.137:98/gslb/dsdqpub/dnwshd.m3u8?auth=testpub$订阅源
+东南卫视,http://115.57.90.137:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 东南卫视,http://218.13.139.26:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-东南卫视,http://iptv.huuc.edu.cn/hls/dnhd.m3u8$订阅源
-东南卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226991/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EQ6F5Mjgs0tJyEArWFL3vQA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-东南卫视,http://[2409:8087:2001:20:2800:0:df6e:eb0a]/wh7f454c46tw2900649569_-743777193/ott.mobaibox.com/PLTV/3/224/3221227670/index.m3u8?icpid=3&RTS=1669701501&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3$订阅源
-东南卫视,http://t.061899.xyz/tl/tl.php?id=dnws$订阅源
-东南卫视,https://zby.130519.xyz/PLTV/11/224/3221225745/index.m3u8$订阅源
-东南卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001201/index.m3u8$订阅源
-东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$订阅源
-东南卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8$订阅源
-东方卫视,http://198.204.228.26/live/dfwshd.m3u8$订阅源
-东方卫视,http://74.91.26.218:82/live/dfwshd.m3u8$订阅源
-东方卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd$订阅源
-东方卫视,http://173.208.212.130:8181/720p/dfws.m3u8$订阅源
-东方卫视,http://204.12.221.218:8181/3m1080p/dfws.m3u8$订阅源
-东方卫视,http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009$订阅源
+东南卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.94:5140$订阅源
+东南卫视,http://hiliu.myds.me:18088/rtp/239.69.1.108:10286$订阅源
+东南卫视,http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8$订阅源
+东南卫视,http://home.scanflove.com:7788/rtp/235.254.198.129:7980$订阅源
+东南卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.156:8148$订阅源
 东方卫视,http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub$订阅源
 东方卫视,http://107.150.60.122/live/dfwshd.m3u8$订阅源
+东方卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd$订阅源
+东方卫视,http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009$订阅源
+东方卫视,http://204.12.221.218:8181/3m1080p/dfws.m3u8$订阅源
+东方卫视,http://173.208.212.130:8181/720p/dfws.m3u8$订阅源
 东方卫视,http://115.57.90.137:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+东方卫视,http://74.91.26.218:82/live/dfwshd.m3u8$订阅源
 东方卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226898/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0uh4lyjjBCCN7TCq21vSIQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 东方卫视,http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw2542426131_1585848046/ott.mobaibox.com/PLTV/3/224/3221227511/index.m3u8?icpid=3&RTS=1668597336&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
 东方卫视,http://iptv.huuc.edu.cn/hls/dfhd.m3u8$订阅源
-东方卫视,http://t.061899.xyz/tl/tl.php?id=dfws$订阅源
 东方卫视,https://zby.130519.xyz/PLTV/11/224/3221225725/index.m3u8$订阅源
 东方卫视,https://zby.130519.xyz/PLTV/11/224/3221226106/index.m3u8$订阅源
-兵团卫视,http://192.151.150.154/live/btws.m3u8$订阅源
+东方卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001013/index.m3u8$订阅源
+东方卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8$订阅源
 兵团卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btws$订阅源
+兵团卫视,http://192.151.150.154/live/btws.m3u8$订阅源
 兵团卫视,http://198.204.228.26/live/btws.m3u8$订阅源
 兵团卫视,http://38.75.136.137:98/gslb/dsdqpub/btws.m3u8?auth=testpub$订阅源
-兵团卫视,http://107.150.60.122/live/btws.m3u8$订阅源
 兵团卫视,http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 兵团卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001066/index.m3u8$订阅源
 兵团卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8$订阅源
@@ -569,45 +558,45 @@ CGTN西班牙语,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch000000909900
 兵团卫视,http://nas.hssvm.com:8888/udp/225.1.1.57:5002$订阅源
 兵团卫视,https://stream1.freetv.fun/bing-tuan-wei-shi-45.m3u8$订阅源
 兵团卫视,https://stream1.freetv.fun/bing-tuan-wei-shi-42.m3u8$订阅源
-内蒙古卫视,https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
 内蒙古卫视,https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
+内蒙古卫视,https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
 内蒙古卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws$订阅源
 内蒙古卫视,http://satellitepull.cnr.cn/live/wx32nmgws/playlist.m3u8$订阅源
-内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8$订阅源
-内蒙古卫视,http://192.151.150.154/live/nmgws.m3u8$订阅源
-内蒙古卫视,http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 内蒙古卫视,http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-内蒙古卫视,http://198.204.228.26/live/nmgws.m3u8$订阅源
+内蒙古卫视,http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8$订阅源
+内蒙古卫视,http://feiniu-nas.xipinju.top:8767/nmgws.m3u8$订阅源
 内蒙古卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227018/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErN_hoRDwApMKnJqiNHvn9w%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-内蒙古卫视,http://t.061899.xyz/tl/tl.php?id=nmws$订阅源
 内蒙古卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001068/index.m3u8$订阅源
 内蒙古卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225634/index.m3u8$订阅源
 内蒙古卫视,https://iptv.catvod.com/catvod.php?id=nmws$订阅源
 内蒙古卫视,https://stream1.freetv.fun/325ee158a9026a625e36ada7cab8bf4606657903a9312e1c19a2af5e7a73d1b7.m3u8$订阅源
+内蒙古卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/nmgws$订阅源
+内蒙古卫视,http://nas.hssvm.com:8888/udp/225.1.1.32:5002$订阅源
 北京卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=23&token=sfjfd78tfk$订阅源
 北京卫视,http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009$订阅源
 北京卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd$订阅源
-北京卫视,http://38.75.136.137:98/gslb/dsdqpub/bjwshd.m3u8?auth=testpub$订阅源
 北京卫视,http://204.12.221.218:8181/3m1080p/bjws.m3u8$订阅源
 北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8$订阅源
 北京卫视,http://173.208.212.130:8181/720p/bjws.m3u8$订阅源
+北京卫视,http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+北京卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.87:5140$订阅源
+北京卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.91:5146$订阅源
+北京卫视,http://118.193.115.2:9901/tsfile/live/0122_1.m3u8?key=txiptv$订阅源
+北京卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.76:10760$订阅源
+北京卫视,http://hiliu.myds.me:18088/rtp/239.254.96.141:8920$订阅源
 北京卫视,http://198.204.228.26/live/bjwshd.m3u8$订阅源
-北京卫视,http://110.72.84.44:808/hls/1005/index.m3u8$订阅源
-北京卫视,http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-北京卫视,http://218.13.139.26:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+北京卫视,http://38.75.136.137:98/gslb/dsdqpub/bjwshd.m3u8?auth=testpub$订阅源
 北京卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226900/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EcYPi33WFyhvd6SjmqUKhJg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-北京卫视,http://[2409:8087:2001:20:2800:0:df6e:eb0b]/wh7f454c46tw2687876293_-1703018199/ott.mobaibox.com/PLTV/3/224/3221227508/index.m3u8?icpid=3&RTS=1668597482&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3$订阅源
-北京卫视,http://iptv.huuc.edu.cn/hls/btv1hd.m3u8$订阅源
-北京卫视,https://zby.130519.xyz/PLTV/11/224/3221225724/index.m3u8$订阅源
-吉林卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd$订阅源
 吉林卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=24&token=sfjfd78tfk$订阅源
-吉林卫视,http://107.150.60.122/live/jlwshd.m3u8$订阅源
+吉林卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd$订阅源
 吉林卫视,http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub$订阅源
-吉林卫视,http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+吉林卫视,http://107.150.60.122/live/jlwshd.m3u8$订阅源
+吉林卫视,http://61.138.99.166:10080/hls/71/index.m3u8$订阅源
+吉林卫视,http://112.123.243.37:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 吉林卫视,https://zby.130519.xyz/PLTV/11/224/3221226149/index.m3u8$订阅源
 吉林卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227015/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EW5-3AVdwD5KlUpuA4mz7Cg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 吉林卫视,http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw1874077489_789689702/ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8?icpid=3&RTS=1669700475&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3$订阅源
-吉林卫视,http://t.061899.xyz/tl/tl.php?id=jlws$订阅源
 吉林卫视,https://zby.130519.xyz/PLTV/11/224/3221226082/index.m3u8$订阅源
 吉林卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001225/index.m3u8$订阅源
 吉林卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8$订阅源
@@ -615,131 +604,132 @@ CGTN西班牙语,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch000000909900
 吉林卫视,https://iptv.catvod.com/catvod.php?id=jlws$订阅源
 吉林卫视,https://live.chinacert.cftest5.cn/cnmg/live/947472500$订阅源
 天津卫视,http://173.208.212.130:8181/720p/tjws.m3u8$订阅源
-天津卫视,http://107.150.60.122/live/tjwshd.m3u8$订阅源
 天津卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd$订阅源
 天津卫视,http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub$订阅源
-天津卫视,http://198.204.228.26/live/tjwshd.m3u8$订阅源
+天津卫视,http://192.151.150.154/live/tjwshd.m3u8$订阅源
 天津卫视,http://204.12.221.218:8181/3m1080p/tjws.m3u8$订阅源
-天津卫视,http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+天津卫视,http://218.13.139.26:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+天津卫视,http://115.57.90.137:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+天津卫视,http://gfr.x3322.net:9901/tsfile/live/1090_1.m3u8$订阅源
+天津卫视,http://49.66.187.254:60001/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+天津卫视,http://198.204.228.26/live/tjwshd.m3u8$订阅源
 天津卫视,http://iptv.huuc.edu.cn/hls/tjhd.m3u8$订阅源
 天津卫视,https://zby.130519.xyz/PLTV/11/224/3221225742/index.m3u8$订阅源
 天津卫视,http://[2409:8087:1a01:df::4030]:80/TVOD/88888888/224/3221225972/main.m3u8$订阅源
 天津卫视,http://[2409:8087:1a0a:df::404b]/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226459/index.m3u8$订阅源
 天津卫视,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226459/index.m3u8$订阅源
-天津卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226954/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Eaf3wyULP1h575eM_4ByMDg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-天津卫视,http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw2730715388_788631706/ott.mobaibox.com/PLTV/3/224/3221227488/index.m3u8?icpid=3&RTS=1668597525&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3$订阅源
-天津卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001036/index.m3u8$订阅源
-宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
 宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
 宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
+宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
 宁夏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxws$订阅源
 宁夏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss$订阅源
 宁夏卫视,http://192.151.150.154/live/nxws.m3u8$订阅源
-宁夏卫视,http://38.75.136.137:98/gslb/dsdqpub/nxws.m3u8?auth=testpub$订阅源
 宁夏卫视,http://198.204.228.26/live/nxws.m3u8$订阅源
-宁夏卫视,http://107.150.60.122/live/nxws.m3u8$订阅源
-宁夏卫视,http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+宁夏卫视,http://38.75.136.137:98/gslb/dsdqpub/nxws.m3u8?auth=testpub$订阅源
 宁夏卫视,http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+宁夏卫视,http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+宁夏卫视,http://204.12.221.218:8181/3m1080p/nxws.m3u8$订阅源
+宁夏卫视,http://107.150.60.122/live/nxws.m3u8$订阅源
 宁夏卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227003/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ESco1zinvdUYzleEkXYhIvA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-宁夏卫视,http://t.061899.xyz/tl/tl.php?id=nxws$订阅源
 宁夏卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001074/index.m3u8$订阅源
 宁夏卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8$订阅源
-安徽卫视,http://192.151.150.154/live/ahwshd.m3u8$订阅源
-安徽卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd$订阅源
-安徽卫视,http://198.204.228.26/live/ahwshd.m3u8$订阅源
 安徽卫视,http://173.208.212.130:8181/720p/ahws.m3u8$订阅源
-安徽卫视,http://204.12.221.218:8181/3m1080p/ahws.m3u8$订阅源
+安徽卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd$订阅源
+安徽卫视,http://192.151.150.154/live/ahwshd.m3u8$订阅源
 安徽卫视,http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub$订阅源
-安徽卫视,http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-安徽卫视,http://218.13.139.26:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-安徽卫视,http://27.129.145.110:4433/hls/26/index.m3u8$订阅源
+安徽卫视,http://204.12.221.218:8181/3m1080p/ahws.m3u8$订阅源
 安徽卫视,http://107.150.60.122/live/ahwshd.m3u8$订阅源
+安徽卫视,http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 安徽卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226943/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0QmKQ_slRCwvVVUUfxPVbw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 安徽卫视,http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw2802330256_375747539/ott.mobaibox.com/PLTV/3/224/3221227558/index.m3u8?icpid=3&RTS=1668597596&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3$订阅源
 安徽卫视,http://iptv.huuc.edu.cn/hls/ahhd.m3u8$订阅源
 安徽卫视,https://zby.130519.xyz/PLTV/11/224/3221225739/index.m3u8$订阅源
 安徽卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001037/index.m3u8$订阅源
+安徽卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8$订阅源
+安徽卫视,http://api.kkitv.itv888.cn:8080/hls/m8hvytneunk/index.m3u8$订阅源
+安徽卫视,https://iptv.catvod.com/catvod.php?id=ahws$订阅源
+山东卫视,http://173.208.212.130:8181/720p/sdws.m3u8$订阅源
 山东卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd$订阅源
-山东卫视,http://198.204.228.26/live/sdwshd.m3u8$订阅源
-山东卫视,http://204.12.221.218:8181/3m1080p/sdws.m3u8$订阅源
 山东卫视,http://192.151.150.154/live/sdwshd.m3u8$订阅源
 山东卫视,http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub$订阅源
-山东卫视,http://173.208.212.130:8181/720p/sdws.m3u8$订阅源
+山东卫视,http://204.12.221.218:8181/3m1080p/sdws.m3u8$订阅源
 山东卫视,http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-山东卫视,http://101.66.195.58:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-山东卫视,http://101.66.194.79:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+山东卫视,http://gfr.x3322.net:9901/tsfile/live/1098_1.m3u8$订阅源
 山东卫视,http://107.150.60.122/live/sdwshd.m3u8$订阅源
 山东卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226957/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjW26v5VaHGy1jQuIA-4EbA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 山东卫视,http://[2409:8087:2001:20:2800:0:df6e:eb10]/wh7f454c46tw2848465480_1677095697/ott.mobaibox.com/PLTV/3/224/3221227517/index.m3u8?icpid=3&RTS=1668597642&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3$订阅源
 山东卫视,http://iptv.huuc.edu.cn/hls/sdhd.m3u8$订阅源
-山东卫视,http://t.061899.xyz/tl/tl.php?id=sdws$订阅源
 山东卫视,https://zby.130519.xyz/PLTV/11/224/3221225733/index.m3u8$订阅源
+山东卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001028/index.m3u8$订阅源
+山东卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8$订阅源
+山东卫视,https://hlsbkmgsplive.miguvideo.com/wd_r4/yg/shandongwshd/3000/01.m3u8?&HlsSubType=&encrypt=$订阅源
+广东卫视,http://198.204.228.26/live/gdwshd.m3u8$订阅源
+广东卫视,http://173.208.212.130:8181/720p/gdws.m3u8$订阅源
 广东卫视,http://204.12.221.218:8181/3m1080p/gdws.m3u8$订阅源
 广东卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd$订阅源
-广东卫视,http://173.208.212.130:8181/720p/gdws.m3u8$订阅源
 广东卫视,http://107.150.60.122/live/gdwshd.m3u8$订阅源
 广东卫视,http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub$订阅源
-广东卫视,http://204.12.221.218:8181/3m1080p/gdwshd.m3u8$订阅源
 广东卫视,https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4$订阅源
+广东卫视,http://204.12.221.218:8181/3m1080p/gdwshd.m3u8$订阅源
 广东卫视,https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8$订阅源
-广东卫视,http://tv.8610000.cn:555/gdtv/gdtv.php?id=43$订阅源
 广东卫视,http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+广东卫视,http://218.13.139.26:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+广东卫视,http://74.91.26.218:82/live/gdwshd.m3u8$订阅源
+广东卫视,http://115.57.90.137:85/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+广东卫视,http://tv.8610000.cn:555/gdtv/gdtv.php?id=43$订阅源
 广东卫视,https://hls-gateway.vpstv.net/streams/476943.m3u8$订阅源
-广东卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226961/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E2MGyx659D_aaDPP0qt3NgA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-广东卫视,http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw2917484419_-1632335828/ott.mobaibox.com/PLTV/3/224/3221227476/index.m3u8?icpid=3&RTS=1668597711&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3$订阅源
-广东卫视,http://iptv.huuc.edu.cn/hls/gdhd.m3u8$订阅源
-广东卫视,http://t.061899.xyz/tl/tl.php?id=gdws$订阅源
 新疆卫视,https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
-新疆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws$订阅源
 新疆卫视,http://107.150.60.122/live/xjws.m3u8$订阅源
+新疆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws$订阅源
 新疆卫视,http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub$订阅源
 新疆卫视,http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+新疆卫视,http://222.71.55.147:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 新疆卫视,http://198.204.228.26/live/xjws.m3u8$订阅源
+新疆卫视,http://115.57.90.137:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 新疆卫视,http://goo.bkpcp.top/mg/xjws$订阅源
 新疆卫视,http://[2409:8087:1a0a:df::404b]/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221225635/index.m3u8$订阅源
 新疆卫视,http://[2409:8087:2001:20:2800:0:df6e:eb0b]/wh7f454c46tw993550557_162751766/ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8?icpid=3&RTS=1668604377&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3$订阅源
 新疆卫视,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226460/index.m3u8$订阅源
 新疆卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226546/1.m3u8$订阅源
 新疆卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227011/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ExAUu61iVvo_xYbANWJhgXw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-新疆卫视,http://t.061899.xyz/tl/tl.php?id=xjws$订阅源
 新疆卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001065/index.m3u8$订阅源
-新疆卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8$订阅源
-江苏卫视,http://74.91.26.218:82/live/jswshd.m3u8$订阅源
+江苏卫视,http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub$订阅源
 江苏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd$订阅源
+江苏卫视,http://204.12.221.218:8181/3m1080p/jsws.m3u8$订阅源
 江苏卫视,http://173.208.212.130:8181/720p/jsws.m3u8$订阅源
 江苏卫视,http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009$订阅源
-江苏卫视,http://204.12.221.218:8181/3m1080p/jsws.m3u8$订阅源
-江苏卫视,http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub$订阅源
 江苏卫视,http://107.150.60.122/live/jswshd.m3u8$订阅源
+江苏卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.85:5140$订阅源
+江苏卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.18:5146$订阅源
+江苏卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.74:10740$订阅源
+江苏卫视,https://stream2.jlntv.cn/sytv/sd/live.m3u8$订阅源
+江苏卫视,http://74.91.26.218:82/live/jswshd.m3u8$订阅源
 江苏卫视,http://198.204.228.26/live/jswshd.m3u8$订阅源
-江苏卫视,http://218.13.138.139:59901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 江苏卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226897/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0BmO6uHF7WFoTed__Xr3NQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 江苏卫视,http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw2983110475_-1591539074/ott.mobaibox.com/PLTV/3/224/3221228097/index.m3u8?icpid=3&RTS=1668597777&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3$订阅源
 江苏卫视,http://iptv.huuc.edu.cn/hls/jshd.m3u8$订阅源
-江苏卫视,http://t.061899.xyz/tl/tl.php?id=jsws$订阅源
-江苏卫视,https://zby.130519.xyz/PLTV/11/224/3221225720/index.m3u8$订阅源
-江苏卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001033/index.m3u8$订阅源
 江西卫视,https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
 江西卫视,http://192.151.150.154/live/jxwshd.m3u8$订阅源
-江西卫视,http://204.12.221.218:8181/3m1080p/jxws.m3u8$订阅源
+江西卫视,http://sagrad.org:8181/3m1080p/jxws.m3u8$订阅源
 江西卫视,http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub$订阅源
 江西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd$订阅源
-江西卫视,http://sagrad.org:8181/3m1080p/jxws.m3u8$订阅源
-江西卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=29&token=sfjfd78tfk$订阅源
+江西卫视,http://204.12.221.218:8181/3m1080p/jxws.m3u8$订阅源
 江西卫视,http://198.204.228.26/live/jxwshd.m3u8$订阅源
-江西卫视,http://107.150.60.122/live/jxwshd.m3u8$订阅源
-江西卫视,http://221.7.175.154:8445/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+江西卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.95:5140$订阅源
+江西卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.123:8164$订阅源
+江西卫视,http://123.117.173.7:8118/rtp/239.3.1.123:8164$订阅源
+江西卫视,http://mg.cttv.vip/783847495$订阅源
 江西卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226956/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Ei6ZIpVizXlewg-YfGvH8dA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 江西卫视,http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw1965546073_-1364170119/ott.mobaibox.com/PLTV/3/224/3221228109/index.m3u8?icpid=3&RTS=1669700566&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
 江西卫视,http://iptv.huuc.edu.cn/hls/jxhd.m3u8$订阅源
-江西卫视,http://t.061899.xyz/tl/tl.php?id=jxws$订阅源
 江西卫视,https://zby.130519.xyz/PLTV/11/224/3221225740/index.m3u8$订阅源
 河北卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd$订阅源
-河北卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=30&token=sfjfd78tfk$订阅源
-河北卫视,http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub$订阅源
-河北卫视,https://www.yangshipin.cn/tv/home?pid=600002493$订阅源
-河北卫视,http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-河北卫视,http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+河北卫视,http://www.wjyu.top:4022/rtp/233.18.204.103:5140$订阅源
+河北卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.1.214:5146$订阅源
+河北卫视,http://222.89.19.13:808/hls/42/index.m3u8$订阅源
+河北卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.148:8072$订阅源
+河北卫视,http://hiliu.myds.me:18088/rtp/239.254.96.113:9616$订阅源
+河北卫视,http://mg.cttv.vip/962042070$订阅源
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 河北卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227014/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErSGjhI3DMaaAASPrbQJYTg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 河北卫视,http://[2409:8087:2001:20:2800:0:df6e:eb05]/wh7f454c46tw1698524218_988816054/ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8?icpid=3&RTS=1669700299&from=40&popid=40&hms_devid=2041&prioritypopid=40&vqe=3$订阅源
@@ -748,192 +738,193 @@ CGTN西班牙语,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch000000909900
 河北卫视,https://zby.130519.xyz/PLTV/11/224/3221226107/index.m3u8$订阅源
 河北卫视,http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=2510710360&k=3d44740039027301acf8341d7361ab59$订阅源
 河北卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001229/index.m3u8$订阅源
-河北卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8$订阅源
 河南卫视,http://lxajh.top/tv/hn.php?id=hnws$订阅源
 河南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd$订阅源
-河南卫视,https://www.yangshipin.cn/tv/home?pid=600002525$订阅源
-河南卫视,http://107.150.60.122/live/hawshd.m3u8$订阅源
 河南卫视,http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub$订阅源
-河南卫视,http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 河南卫视,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481$订阅源
-河南卫视,http://198.204.228.26/live/hawshd.m3u8$订阅源
+河南卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.17:5146$订阅源
+河南卫视,http://107.150.60.122/live/hawshd.m3u8$订阅源
+河南卫视,http://hiliu.myds.me:18088/rtp/239.69.1.168:10644$订阅源
+河南卫视,http://joyznm.i234.me:20000/rtp/239.3.1.50:8184$订阅源
 河南卫视,http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw1784575403_-1712002709/ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8?icpid=3&RTS=1669700385&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
-河南卫视,http://t.061899.xyz/tl/tl.php?id=hnws$订阅源
 河南卫视,https://zby.130519.xyz/PLTV/11/224/3221226132/index.m3u8$订阅源
 河南卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001222/index.m3u8$订阅源
 河南卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8$订阅源
 河南卫视,https://iptv.catvod.com/catvod.php?id=hnws$订阅源
 河南卫视,http://b.xiongnas.top:8888/rtp/239.3.1.50:8184$订阅源
-浙江卫视,http://198.204.228.26/live/zjwshd.m3u8$订阅源
+河南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.29:8000$订阅源
 浙江卫视,http://204.12.221.218:8181/3m1080p/zjws.m3u8$订阅源
+浙江卫视,http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub$订阅源
 浙江卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd$订阅源
 浙江卫视,http://173.208.212.130:8181/720p/zjws.m3u8$订阅源
-浙江卫视,http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub$订阅源
-浙江卫视,http://74.91.26.218:82/live/zjwshd.m3u8$订阅源
 浙江卫视,http://107.150.60.122/live/zjwshd.m3u8$订阅源
+浙江卫视,http://198.204.228.26/live/zjwshd.m3u8$订阅源
+浙江卫视,http://74.91.26.218:82/live/zjwshd.m3u8$订阅源
+浙江卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.84:5140$订阅源
 浙江卫视,http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-浙江卫视,http://45.192.97.170:8880/play/344.m3u8$订阅源
-浙江卫视,http://218.13.139.26:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+浙江卫视,http://server.juzhijian.com:8822/rtp/239.16.20.71:10710$订阅源
+浙江卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.89:5146$订阅源
+浙江卫视,http://hiliu.myds.me:18088/rtp/239.254.96.143:8932$订阅源
 浙江卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226899/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ETYfTgTra_pUx2cPrgZ_BDw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 浙江卫视,http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw1197826796_-265147758/ott.mobaibox.com/PLTV/3/224/3221227491/index.m3u8?icpid=3&RTS=1669699798&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3$订阅源
 浙江卫视,http://iptv.huuc.edu.cn/hls/zjhd.m3u8$订阅源
-浙江卫视,https://play-qukan.cztv.com/live/1746687519046362.m3u8$订阅源
-浙江卫视,https://zby.130519.xyz/PLTV/11/224/3221225727/index.m3u8$订阅源
 海南卫视,http://204.12.221.218:8181/3m1080p/lyws.m3u8$订阅源
 海南卫视,http://sagrad.org:8181/3m1080p/lyws.m3u8$订阅源
-海南卫视,http://110.72.84.44:808/hls/1/index.m3u8$订阅源
+海南卫视,http://110.72.84.64:808/hls/1/index.m3u8$订阅源
+海南卫视,http://hiliu.myds.me:18088/rtp/239.69.1.151:10542$订阅源
+海南卫视,http://222.89.19.13:808/hls/57/index.m3u8$订阅源
+海南卫视,http://esxi.juzhijian.com:8822/rtp/239.16.20.97:10970$订阅源
 海南卫视,https://zby.130519.xyz/PLTV/11/224/3221226154/index.m3u8$订阅源
 海南卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227029/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EEuBMjt2kLMD8fAO7QYER7Q%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 海南卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001183/index.m3u8$订阅源
-海南卫视,http://t.061899.xyz/tl/tl.php?id=hinws$订阅源
 海南卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8$订阅源
 海南卫视,http://api.kkitv.itv888.cn:8080/hls/c1cajhsgba8/index.m3u8$订阅源
 海南卫视,https://iptv.catvod.com/catvod.php?id=hinws$订阅源
 海南卫视,http://b.xiongnas.top:8888/rtp/239.3.1.45:8304$订阅源
 海南卫视,http://www.huijie5421.cn:8800/rtp/239.49.8.83:8000$订阅源
 海南卫视,http://a.xiongnas.top:8888/rtp/239.3.1.45:8304$订阅源
-海南卫视,http://x1x.bid:5146/rtp/239.3.1.45:8304$订阅源
-海南卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/haiws$订阅源
 深圳卫视,http://204.12.221.218:8181/3m1080p/szwshd.m3u8$订阅源
 深圳卫视,http://173.208.212.130:8181/720p/szws.m3u8$订阅源
-深圳卫视,http://198.204.228.26/live/szwshd.m3u8$订阅源
-深圳卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd$订阅源
-深圳卫视,http://204.12.221.218:8181/3m1080p/szws.m3u8$订阅源
-深圳卫视,http://74.91.26.218:82/live/szwshd.m3u8$订阅源
 深圳卫视,http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub$订阅源
-深圳卫视,https://www.yangshipin.cn/tv/home?pid=600002481$订阅源
+深圳卫视,http://204.12.221.218:8181/3m1080p/szws.m3u8$订阅源
+深圳卫视,http://198.204.228.26/live/szwshd.m3u8$订阅源
 深圳卫视,http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+深圳卫视,http://107.150.60.122/live/szwshd.m3u8$订阅源
 深圳卫视,http://115.57.90.137:85/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 深圳卫视,http://112.123.243.37:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-深圳卫视,http://110.72.84.44:808/hls/1008/index.m3u8$订阅源
+深圳卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.89:5140$订阅源
+深圳卫视,http://www.wjyu.top:4022/rtp/233.18.204.89:5140$订阅源
+深圳卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.134:8020$订阅源
+深圳卫视,http://server.juzhijian.com:8822/rtp/239.16.20.77:10770$订阅源
+深圳卫视,http://74.91.26.218:82/live/szwshd.m3u8$订阅源
 深圳卫视,http://iptv.huuc.edu.cn/hls/szhd.m3u8$订阅源
-深圳卫视,https://zby.130519.xyz/PLTV/11/224/3221225728/index.m3u8$订阅源
-深圳卫视,http://php.jdshipin.com/TVOD/hnyd.php?id=200000001898/460000089800010068$订阅源
+湖北卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=34&token=sfjfd78tfk$订阅源
+湖北卫视,http://192.151.150.154/live/hbwshd.m3u8$订阅源
 湖北卫视,http://204.12.221.218:8181/3m1080p/hbws.m3u8$订阅源
 湖北卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd$订阅源
-湖北卫视,http://192.151.150.154/live/hbwshd.m3u8$订阅源
-湖北卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=34&token=sfjfd78tfk$订阅源
 湖北卫视,http://38.75.136.137:98/gslb/dsdqpub/hbwshd.m3u8?auth=testpub$订阅源
+湖北卫视,http://sagrad.org:8181/3m1080p/hbws.m3u8$订阅源
 湖北卫视,http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-湖北卫视,http://101.66.195.58:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-湖北卫视,http://110.72.84.64:808/hls/1010/index.m3u8$订阅源
 湖北卫视,http://107.150.60.122/live/hbwshd.m3u8$订阅源
-湖北卫视,http://iptv.huuc.edu.cn/hls/hbhd.m3u8$订阅源
-湖北卫视,https://zby.130519.xyz/PLTV/11/224/3221225729/index.m3u8$订阅源
-湖北卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226952/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EREB40lnZnCEwjRy7LZuhIQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-湖北卫视,http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw3059146177_-1525708880/ott.mobaibox.com/PLTV/3/224/3221227479/index.m3u8?icpid=3&RTS=1668597853&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3$订阅源
-湖北卫视,http://t.061899.xyz/tl/tl.php?id=hubws$订阅源
-湖北卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001027/index.m3u8$订阅源
-湖南卫视,http://173.208.212.130:8181/1080p/hnws.m3u8$订阅源
+湖北卫视,http://218.13.139.26:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+湖北卫视,http://gfr.x3322.net:9901/tsfile/live/1088_1.m3u8$订阅源
+湖北卫视,http://lbyjlt.vv5678.cn:8880/rtp/239.77.0.95:5146$订阅源
+湖北卫视,http://vpn.famcloud.top:9878/rtp/239.3.1.138:8044$订阅源
+湖北卫视,http://hiliu.myds.me:18088/rtp/239.254.96.115:8664$订阅源
+湖北卫视,http://sdray.gicp.net:8822/rtp/239.16.20.87:10870$订阅源
+湖北卫视,http://mg.cttv.vip/947472496$订阅源
+湖南卫视,http://173.208.212.130:8181/720p/hnws.m3u8$订阅源
 湖南卫视,http://204.12.221.218:8181/3m1080p/hnws.m3u8$订阅源
 湖南卫视,http://192.151.150.154/live/hnwshd.m3u8$订阅源
+湖南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnwshd$订阅源
 湖南卫视,http://38.75.136.137:98/gslb/dsdqpub/hnwshd.m3u8?auth=testpub$订阅源
-湖南卫视,http://173.208.212.130:8181/720p/hnws.m3u8$订阅源
-湖南卫视,http://sagrad.org:8181/3m1080p/hnws.m3u8$订阅源
-湖南卫视,http://173.208.234.146/live/hnws.m3u8$订阅源
-湖南卫视,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8$订阅源
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8$订阅源
+湖南卫视,http://198.204.228.26/live/hnwshd.m3u8$订阅源
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8$订阅源
+湖南卫视,http://74.91.26.218:82/live/hnwshd.m3u8$订阅源
 湖南卫视,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8$订阅源
-湖南卫视,http://112.123.243.37:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-湖南卫视,http://58.56.162.102:4466/newlive/live/hls/18/live.m3u8$订阅源
-湖南卫视,http://218.13.139.26:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-湖南卫视,http://221.7.175.154:8445/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-湖南卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226509/1.m3u8?zoneoffset=480&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%7E%7EV2.0%7EIGb_ib7rnBX9_sANRKq9sg%7EpK8OKM5JoJWWbLRyLfPcUMkwWZ90MzSI9S9PDltJsYzd0ZGcS3Tkh7syciNKJa-w60mDOdwtDyoNwCx9aRgzHNH9AUREV_qvNJtXHRPzYw0%7EExtInfo9bj61dxzlMXrsixrqcFYPg%3D%3D%3A20221022013542%2C915973%2C119.123.71.209%2C20221022013542%2C10000100000000050000000003873458%2C915973%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C10000100000000060000000007253514_0%2CEND&GuardEncType=2$订阅源
-湖南卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001026/index.m3u8$订阅源
+湖南卫视,http://107.150.60.122/live/hnwshd.m3u8$订阅源
+湖南卫视,http://gfr.x3322.net:9901/tsfile/live/1084_1.m3u8$订阅源
+湖南卫视,http://liuwenxiaokevin.top:14044/rtp/233.18.204.86:5140$订阅源
+湖南卫视,http://home.scanflove.com:7788/rtp/235.254.198.62:1524$订阅源
+湖南卫视,http://hiliu.myds.me:18088/rtp/239.254.96.139:8908$订阅源
 甘肃卫视,http://sagrad.org:8181/3m1080p/gsws.m3u8$订阅源
 甘肃卫视,http://192.151.150.154/live/gswshd.m3u8$订阅源
-甘肃卫视,http://204.12.221.218:8181/3m1080p/gsws.m3u8$订阅源
-甘肃卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd$订阅源
-甘肃卫视,http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub$订阅源
-甘肃卫视,http://107.150.60.122/live/gswshd.m3u8$订阅源
 甘肃卫视,http://198.204.228.26/live/gswshd.m3u8$订阅源
+甘肃卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd$订阅源
+甘肃卫视,http://204.12.221.218:8181/3m1080p/gsws.m3u8$订阅源
+甘肃卫视,http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub$订阅源
+甘肃卫视,http://112.123.243.37:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+甘肃卫视,http://107.150.60.122/live/gswshd.m3u8$订阅源
 甘肃卫视,https://zby.130519.xyz/PLTV/11/224/3221226090/index.m3u8$订阅源
 甘肃卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 甘肃卫视,http://[2409:8087:2001:20:2800:0:df6e:eb1a]/wh7f454c46tw1400573680_-1979013462/ott.mobaibox.com/PLTV/3/224/3221227568/index.m3u8?icpid=3&RTS=1668600490&from=40&popid=40&hms_devid=2116&prioritypopid=40&vqe=3$订阅源
-甘肃卫视,http://t.061899.xyz/tl/tl.php?id=gsws$订阅源
 甘肃卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001298/index.m3u8$订阅源
 甘肃卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8$订阅源
 甘肃卫视,https://iptv.catvod.com/catvod.php?id=gsws$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 西藏卫视,https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
+西藏卫视,http://198.204.228.26/live/xzws.m3u8$订阅源
 西藏卫视,http://38.75.136.137:98/gslb/dsdqpub/xzws.m3u8?auth=testpub$订阅源
-西藏卫视,http://192.151.150.154/live/xzws.m3u8$订阅源
 西藏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws$订阅源
+西藏卫视,http://192.151.150.154/live/xzws.m3u8$订阅源
+西藏卫视,http://222.71.55.147:85/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 西藏卫视,http://107.150.60.122/live/xzws.m3u8$订阅源
-西藏卫视,http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-西藏卫视,http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 西藏卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227033/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EdeTB7OZ9G_VNJk5C3t96fQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 西藏卫视,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8$订阅源
-西藏卫视,http://t.061899.xyz/tl/tl.php?id=xzws$订阅源
 西藏卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001072/index.m3u8$订阅源
 西藏卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8$订阅源
 西藏卫视,https://iptv.catvod.com/catvod.php?id=xzws$订阅源
 西藏卫视,https://stream1.freetv.fun/a49e23e64df3f298107a73164d61744b12634287593fc849d504ba2918b3996d.m3u8$订阅源
 西藏卫视,http://php.jdshipin.com/xztv.php?id=ws$订阅源
+西藏卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/xzws$订阅源
 贵州卫视,https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
-贵州卫视,http://192.151.150.154/live/gzwshd.m3u8$订阅源
 贵州卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd$订阅源
+贵州卫视,http://192.151.150.154/live/gzwshd.m3u8$订阅源
 贵州卫视,http://204.12.221.218:8181/3m1080p/gzws.m3u8$订阅源
 贵州卫视,http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub$订阅源
 贵州卫视,http://198.204.228.26/live/gzwshd.m3u8$订阅源
 贵州卫视,http://107.150.60.122/live/gzwshd.m3u8$订阅源
+贵州卫视,http://gfr.x3322.net:9901/tsfile/live/1100_1.m3u8$订阅源
+贵州卫视,http://222.169.85.8:9901/tsfile/live/0120_1.m3u8$订阅源
+贵州卫视,http://58.56.162.102:4466/newlive/live/hls/41/live.m3u8$订阅源
 贵州卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227012/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EnqBF03rFwPucF8ODtWxLQQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 贵州卫视,http://[2409:8087:2001:20:2800:0:df6e:eb08]/wh7f454c46tw2087544744_109645303/ott.mobaibox.com/PLTV/3/224/3221228136/index.m3u8?icpid=3&RTS=1669700688&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3$订阅源
-贵州卫视,http://t.061899.xyz/tl/tl.php?id=gzws$订阅源
 贵州卫视,https://zby.130519.xyz/PLTV/11/224/3221226173/index.m3u8$订阅源
 贵州卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001184/index.m3u8$订阅源
 贵州卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8$订阅源
-贵州卫视,http://api.kkitv.itv888.cn:8080/hls/5dqtpf3arun/index.m3u8$订阅源
-贵州卫视,https://iptv.catvod.com/catvod.php?id=gzws$订阅源
-辽宁卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=35&token=sfjfd78tfk$订阅源
 辽宁卫视,http://204.12.221.218:8181/3m1080p/lnws.m3u8$订阅源
-辽宁卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd$订阅源
 辽宁卫视,http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub$订阅源
 辽宁卫视,http://192.151.150.154/live/lnwshd.m3u8$订阅源
-辽宁卫视,https://www.yangshipin.cn/tv/home?pid=600002505$订阅源
-辽宁卫视,http://218.13.139.26:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
-辽宁卫视,http://101.66.195.58:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-辽宁卫视,http://221.7.175.154:8445/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+辽宁卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd$订阅源
+辽宁卫视,http://115.57.90.137:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+辽宁卫视,http://gfr.x3322.net:9901/tsfile/live/1097_1.m3u8$订阅源
+辽宁卫视,http://61.143.43.2:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+辽宁卫视,http://mg.cttv.vip/630291707$订阅源
 辽宁卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226966/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E6qJH8Fd-zgCGx3P-Ce86cA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 辽宁卫视,http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw3102310989_-1844874138/ott.mobaibox.com/PLTV/3/224/3221227485/index.m3u8?icpid=3&RTS=1668597896&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
 辽宁卫视,http://iptv.huuc.edu.cn/hls/lnhd.m3u8$订阅源
-辽宁卫视,http://t.061899.xyz/tl/tl.php?id=lnws$订阅源
 辽宁卫视,https://zby.130519.xyz/PLTV/11/224/3221225747/index.m3u8$订阅源
 辽宁卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001035/index.m3u8$订阅源
+辽宁卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8$订阅源
+辽宁卫视,https://hlsbkmgsplive.miguvideo.com/migu/kailu/lnwshd265/54/20200407/01.m3u8?&HlsSubType=&encrypt=$订阅源
+重庆卫视,http://192.151.150.154/live/cqwshd.m3u8$订阅源
 重庆卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=36&token=sfjfd78tfk$订阅源
+重庆卫视,http://107.150.60.122/live/cqwshd.m3u8$订阅源
 重庆卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd$订阅源
+重庆卫视,http://198.204.228.26/live/cqwshd.m3u8$订阅源
 重庆卫视,http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub$订阅源
 重庆卫视,http://204.12.221.218:8181/3m1080p/cqws.m3u8$订阅源
-重庆卫视,http://101.66.199.175:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
-重庆卫视,http://110.72.84.44:808/hls/33/index.m3u8$订阅源
+重庆卫视,http://115.57.90.137:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+重庆卫视,http://hiliu.myds.me:18088/rtp/239.69.1.149:10530$订阅源
 重庆卫视,http://iptv.huuc.edu.cn/hls/cqhd.m3u8$订阅源
 重庆卫视,https://zby.130519.xyz/PLTV/11/224/3221226171/index.m3u8$订阅源
 重庆卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226963/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjTXsJprEx2nE38tdvu5lhA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 重庆卫视,http://[2409:8087:2001:20:2800:0:df6e:eb09]/wh7f454c46tw2787424866_142914197/ott.mobaibox.com/PLTV/3/224/3221228133/index.m3u8?icpid=3&RTS=1669701388&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3$订阅源
-重庆卫视,http://t.061899.xyz/tl/tl.php?id=cqws$订阅源
 重庆卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001129/index.m3u8$订阅源
 重庆卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8$订阅源
-重庆卫视,http://api.kkitv.itv888.cn:8080/hls/ogh3s6tbw6/index.m3u8$订阅源
-重庆卫视,https://iptv.catvod.com/catvod.php?id=cqws$订阅源
 陕西卫视,https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk$订阅源
-陕西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd$订阅源
-陕西卫视,http://204.12.221.218:8181/3m1080p/snws.m3u8$订阅源
 陕西卫视,http://192.151.150.154/live/snwshd.m3u8$订阅源
-陕西卫视,http://107.150.60.122/live/snwshd.m3u8$订阅源
-陕西卫视,http://38.75.136.137:98/gslb/dsdqpub/snwshd.m3u8?auth=testpub$订阅源
-陕西卫视,http://198.204.228.26/live/snwshd.m3u8$订阅源
+陕西卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd$订阅源
 陕西卫视,http://sagrad.org:8181/3m1080p/snws.m3u8$订阅源
+陕西卫视,http://204.12.221.218:8181/3m1080p/snws.m3u8$订阅源
 陕西卫视,http://222.71.55.147:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
+陕西卫视,http://38.75.136.137:98/gslb/dsdqpub/snwshd.m3u8?auth=testpub$订阅源
+陕西卫视,http://218.13.139.26:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 陕西卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226999/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EsGLKaSqf0wDZMbAjeQtfyw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-陕西卫视,http://t.061899.xyz/tl/tl.php?id=sxws$订阅源
 陕西卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001067/index.m3u8$订阅源
 陕西卫视,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8$订阅源
 陕西卫视,https://iptv.catvod.com/catvod.php?id=sxws$订阅源
 陕西卫视,https://live.chinacert.cftest5.cn/cnmg/live/738910838$订阅源
-黑龙江卫视,https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/chunks.m3u8$订阅源
+陕西卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/shxws$订阅源
+陕西卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/738910838$订阅源
 黑龙江卫视,http://110.40.170.5:8890/diai/live_iptv.php?id=39&token=sfjfd78tfk$订阅源
 黑龙江卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd$订阅源
-黑龙江卫视,http://107.150.60.122/live/hljwshd.m3u8$订阅源
-黑龙江卫视,https://www.yangshipin.cn/tv/home?pid=600002498$订阅源
+黑龙江卫视,https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/chunks.m3u8$订阅源
+黑龙江卫视,http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub$订阅源
+黑龙江卫视,http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+黑龙江卫视,http://61.143.43.2:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
+黑龙江卫视,http://mg.cttv.vip/738906901$订阅源
 黑龙江卫视,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226965/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E7UiKL56-L86ihmTWaZ6csw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 黑龙江卫视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001031/index.m3u8$订阅源
 黑龙江卫视,http://iptv.huuc.edu.cn/hls/hljhd.m3u8$订阅源
@@ -942,8 +933,6 @@ CGTN西班牙语,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch000000909900
 黑龙江卫视,http://api.kkitv.itv888.cn:8080/hls/2a24lcvser/index.m3u8$订阅源
 黑龙江卫视,https://iptv.catvod.com/catvod.php?id=hljws$订阅源
 黑龙江卫视,https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8$订阅源
-黑龙江卫视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/hljws$订阅源
-黑龙江卫视,http://nas.hssvm.com:8888/udp/225.1.1.115:5002$订阅源
 
 🌊港·澳·台,#genre#
 HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
@@ -956,14 +945,15 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 凤凰香港,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8$订阅源
 凤凰香港,http://[2409:8087:2001:20:2800:0:df6e:eb1d]:80/ott.mobaibox.com/PLTV/1/224/3221228530/1.m3u8$订阅源
 凤凰香港,https://cdn6.cc.cd/163189/fhhk$订阅源
-凤凰香港,https://epg.pw/stream/8770e89223a086eb1b8a0c931e42296d772a8069ad3eb72540e0c434e7cb3e93.m3u8$订阅源
-凤凰香港,https://cdn.qd.je/163189/fhhk$订阅源
 凤凰香港,https://cdn.qd.je/163189.php?id=fhhk$订阅源
+凤凰香港,https://cdn.qd.je/163189/fhhk$订阅源
+凤凰香港,https://epg.pw/stream/8770e89223a086eb1b8a0c931e42296d772a8069ad3eb72540e0c434e7cb3e93.m3u8$订阅源
 凤凰香港,https://stream1.freetv.fun/feng-huang-xiang-gang-6.ctv$订阅源
 凤凰香港,https://stream1.freetv.fun/feng-huang-xiang-gang-3.ctv$订阅源
 凤凰香港,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhhk$订阅源
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv$订阅源
-翡翠台,http://74.91.26.218:82/live/jade.m3u8$订阅源
+翡翠台,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3145d313a46d56a1&t=1085203289753218843&line=0&token=xxx$订阅源
+翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 翡翠台,http://r.jdshipin.com/qClQf$订阅源
 翡翠台,http://r.jdshipin.com/qrfbg$订阅源
 翡翠台,http://r.jdshipin.com/62WM7$订阅源
@@ -976,34 +966,35 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 翡翠台,http://php.jdshipin.com:8880/smt.php?id=jade_twn$订阅源
 翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct$订阅源
 翡翠台,https://cdn6.cc.cd/163189/fct$订阅源
-翡翠台,https://cdn.qd.je/163189/jade$订阅源
 
 ☘️广东频道,#genre#
+南国都市,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de$订阅源
 南国都市,https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8$订阅源
 南国都市,http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4$订阅源
 南国都市,http://r.jdshipin.com/nWaZO$订阅源
-嘉佳卡通,http://107.150.60.122/live/gdjjkt.m3u8$订阅源
 嘉佳卡通,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001227/index.m3u8$订阅源
 嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-2.ctv$订阅源
 嘉佳卡通,https://live.chinacert.cftest5.cn/cnmg/live/614952364$订阅源
 嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-1.m3u8$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-7.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-23.m3u8$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-21.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-30.m3u8$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-14.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-27.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-20.m3u8$订阅源
 嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-25.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-4.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-19.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-23.m3u8$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-22.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-6.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-14.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-12.ctv$订阅源
+嘉佳卡通,https://www.freetv.top/migu/614952364.m3u8?migutoken=5a8d74ae8c44a9192ca4c8d2dda16dc064f19e693d949833720d678071b996b52c1f2f79dce5e67561950b88d9ac8dcee4ef2f8aeed8993e2c6a44393610b740627912b5132509561815f1eba0$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-30.m3u8$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-21.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-34.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-18.ctv$订阅源
+龙华偶像,https://cdn8.163189.xyz/live/lhox/stream.m3u8$订阅源
 龙华卡通,https://cdn8.163189.xyz/live/lhkt/stream.m3u8$订阅源
 龙华戏剧,http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=249147651430844083&line=1&token=xxx$订阅源
 龙华戏剧,https://cdn8.163189.xyz/live/lhxj/stream.m3u8$订阅源
-龙华戏剧,https://cdn.qd.je/163189/lhxj$订阅源
 龙华戏剧,https://cdn.qd.je/163189.php?id=lhxj$订阅源
-龙华戏剧,https://8.fast.hidns.vip/163189/lhxj$订阅源
+龙华戏剧,https://cdn.qd.je/163189/lhxj$订阅源
 龙华戏剧,https://epg.pw/stream/cf908cfdb24cc4a8297f6f7fd955ca7ef3579e892600280fde9cdcfcffb4e481.m3u8$订阅源
+龙华戏剧,https://8.fast.hidns.vip/163189/lhxj$订阅源
 龙华日韩,https://cdn8.163189.xyz/live/lhrh/stream.m3u8$订阅源
 龙华洋片,https://cdn8.163189.xyz/live/lhyp/stream.m3u8$订阅源
 龙华电影,https://cdn8.163189.xyz/live/lhdy/stream.m3u8$订阅源
@@ -1012,31 +1003,33 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 龙华电影,https://cdn.qd.je/163189/lhdy$订阅源
 龙华电影,https://cdn.qd.je/163189.php?id=lhdy$订阅源
 龙华电影,http://8.fast.hidns.vip/163189/lhdy$订阅源
-龙华经典,https://cdn8.163189.xyz/live/lhjd/stream.m3u8$订阅源
 
 ☘️浙江频道,#genre#
-之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8$订阅源
-之江纪录,https://ysp.lml1971.ccwu.cc/zj_zhijiangjilu/playlist.m3u8$订阅源
+之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8$订阅源
 之江纪录,http://zwebl02.cztv.com/live/channel121080P.m3u8?auth_key=2524708799-0-0-c33efdd495bcdd2ddc42e7c408405037$订阅源
+之江纪录,https://ysp.lml1971.ccwu.cc/zj_zhijiangjilu/playlist.m3u8$订阅源
+普陀电视台,https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8$订阅源
+洞头综合,https://hls.quklive.com/live/play-sh-21.quklive.com/1735612228127376.m3u8?auth_key=2076143235-cf7ae587445f46709dd7d598fb94b9d3-0-64f257e587fc4d964d6041ce4811ae14$订阅源
 象山综合,http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39$订阅源
+象山综合,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed$订阅源
+钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?$订阅源
+钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8$订阅源
+钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8\r\n$订阅源
 钱江都市,http://ali-m-l.cztv.com/channels/lantian/channel002/720p.m3u8$订阅源
 钱江都市,https://t.freetv.fun/live/zhe-jiang-qian-jiang-du-shi-1.m3u8$订阅源
 钱江都市,https://t.freetv.fun/live/zhe-jiang-qian-jiang-du-shi-2.m3u8$订阅源
 钱江都市,https://t.freetv.fun/live/zhe-jiang-qian-jiang-du-shi-3.m3u8$订阅源
 钱江都市,http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8$订阅源
 钱江都市,http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8$订阅源
-钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-3.ctv$订阅源
-钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-4.ctv$订阅源
-钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-1.m3u8$订阅源
 钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-2.m3u8$订阅源
 钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-5.ctv$订阅源
+钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-1.m3u8$订阅源
+钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-3.ctv$订阅源
 钱江都市,https://stream1.freetv.fun/bf079ada709563bdd095159c02dfb5afb53c24e643b73f987100b9d25e9c8f41.m3u8$订阅源
-钱江都市,https://stream1.freetv.fun/qian-jiang-du-shi-2.m3u8$订阅源
-钱江都市,https://ysp.lml1971.ccwu.cc/zj_qianjiangdushi/playlist.m3u8$订阅源
-钱江都市,https://stream1.freetv.fun/qian-jiang-du-shi-1.m3u8$订阅源
+钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-4.ctv$订阅源
 
 ☘️湖南频道,#genre#
-1905电影网,http://php.jdshipin.com:8880/1905.php?id=1905dy$订阅源
+CHC电影,http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0$订阅源
 刘德华电影,https://live.metshop.top/huya/11342424$订阅源
 功夫电影,https://live.metshop.top/huya/11352941$订阅源
 古天乐电影,https://live.metshop.top/huya/29982675$订阅源
@@ -1062,7 +1055,6 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 茶,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002305/index.m3u8/?virtualDomain=yinhe.live_hls.zte.com$订阅源
 谍战电影,https://live.metshop.top/huya/21059585$订阅源
 贺岁电影,https://live.metshop.top/huya/11601986$订阅源
-金鹰卡通,http://221.7.175.154:8445/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0$订阅源
 金鹰卡通,https://zby.130519.xyz/PLTV/11/224/3221226094/index.m3u8$订阅源
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-22.m3u8$订阅源
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-34.m3u8$订阅源
@@ -1077,52 +1069,51 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-4.ctv$订阅源
 金鹰卡通,https://t.freetv.fun/live/jin-ying-qia-tong-4.m3u8$订阅源
 金鹰卡通,https://stream1.freetv.fun/1b907bbf4760e673ec9ab89e2327cd1d9e5df04ca6ef35a6fb07f5b6757f4791.m3u8$订阅源
+金鹰卡通,https://stream1.freetv.fun/10c162a19187277452e11fbe6cc81e691467a45e9aaa62427d2ba9ed3d5254b9.m3u8$订阅源
 金鹰纪实,http://iptv.huuc.edu.cn/hls/gedocu.m3u8$订阅源
 金鹰纪实,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226667/1.m3u8$订阅源
 金鹰纪实,https://hls-gateway.vpstv.net/streams/708834.m3u8$订阅源
 金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-35.m3u8$订阅源
 金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-22.ctv$订阅源
 金鹰纪实,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001230/index.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-9.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-30.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-10.ctv$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-7.ctv$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-24.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-13.ctv$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-1.ctv$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-29.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-gao-qing-3.m3u8$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-2.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-11.m3u8$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-21.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-32.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-41.m3u8$订阅源
+金鹰纪实,https://stream1.freetv.fun/ipv6-jin-ying-ji-shi-20.m3u8$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-24.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-20.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-6.m3u8$订阅源
 韩国电影1,https://stream.ads.ottera.tv/playlist.m3u8?network_id=595$订阅源
 韩国电影2,https://stream.ads.ottera.tv/playlist.m3u8?network_id=743$订阅源
-黄渤电影,http://222.186.39.21:35466/huya/11352876$订阅源
 黄渤电影,https://live.metshop.top/huya/11352876$订阅源
 黄渤电影,http://live.ottiptv.cc/huya/11352876$订阅源
 
 ☘️上海频道,#genre#
-七彩戏剧,http://t.061899.xyz/tl/tl.php?id=qcxj$订阅源
 七彩戏剧,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001308/index.m3u8$订阅源
 七彩戏剧,http://nas.hssvm.com:8888/udp/225.1.1.86:5002$订阅源
 东方影视,http://110.40.170.5:8890/diai/live_iptv.php?id=55&token=sfjfd78tfk$订阅源
-东方影视,http://38.75.136.137:98/gslb/dsdqpub/shdsjhd.m3u8?auth=testpub$订阅源
 东方影视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shdsjhd$订阅源
+东方影视,http://38.75.136.137:98/gslb/dsdqpub/shdsjhd.m3u8?auth=testpub$订阅源
 东方影视,https://zby.130519.xyz/PLTV/11/224/3221225744/index.m3u8$订阅源
 东方影视,https://live.chinacert.cftest5.cn/cnmg/live/617290047$订阅源
 东方影视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001016/index.m3u8$订阅源
-东方影视,http://t.061899.xyz/tl/tl.php?id=dfys$订阅源
-东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-3.m3u8$订阅源
-东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-2.m3u8$订阅源
-东方影视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/617290047$订阅源
 东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-9.m3u8$订阅源
-东方影视,https://t.freetv.fun/live/dong-fang-ying-shi-1.m3u8$订阅源
+东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-4.ctv$订阅源
 东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-8.m3u8$订阅源
-东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-6.m3u8$订阅源
+东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-6.ctv$订阅源
+东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-1.m3u8$订阅源
 东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-12.m3u8$订阅源
+东方影视,https://www.freetv.top/migu/617290047.m3u8?migutoken=86c02ad0875d5cc49d77bcc8bdb628f2c9d508ffc323b964a03c8f92dde4afafa0345cf5a8fefbdf915c748e3d11c6c18e27ae1e21a609cec31a45e6c437db26a7a243625f9cf35c271171a22c$订阅源
+东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-13.m3u8$订阅源
+东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-3.m3u8$订阅源
 东方财经,https://zby.130519.xyz/PLTV/11/224/3221226134/index.m3u8$订阅源
 东方财经,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001318/index.m3u8$订阅源
 东方财经,http://[2409:8087:5e00:24::2d]:6610/000000001000/1/5000000007000010003/index.m3u8?channel-id=bestzb&Contentid=5000000007000010003&livemode=1&stbId=3$订阅源
 东方财经,http://nas.hssvm.com:8888/udp/225.1.1.87:5002$订阅源
-五星体育,http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub$订阅源
 五星体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wxtyhd$订阅源
+五星体育,http://198.204.228.26/live/wxtyhd.m3u8$订阅源
 五星体育,https://zby.130519.xyz/PLTV/11/224/3221225732/index.m3u8$订阅源
 五星体育,https://other.ottiptv.cc/wxty.m3u8$订阅源
 五星体育,https://hls-gateway.vpstv.net/streams/636980.m3u8$订阅源
@@ -1131,12 +1122,13 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 五星体育,https://t.freetv.fun/live/wu-xing-ti-yu.m3u8$订阅源
 五星体育,https://stream1.freetv.fun/wu-xing-ti-yu-4.m3u8$订阅源
 五星体育,https://t.freetv.fun/live/wu-xing-ti-yu-4.m3u8$订阅源
-五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-7.m3u8$订阅源
+五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-10.m3u8$订阅源
 五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-1.m3u8$订阅源
+五星体育,https://stream1.freetv.fun/wu-xing-ti-yu-10.m3u8$订阅源
 五星体育,https://stream1.freetv.fun/wu-xing-ti-yu-13.ctv$订阅源
 五星体育,https://cdn.qd.je/163189/wxty$订阅源
-五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-6.m3u8$订阅源
 哈哈炫动,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xdkthd$订阅源
+哈哈炫动,http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub$订阅源
 哈哈炫动,https://zby.130519.xyz/PLTV/11/224/3221226161/index.m3u8$订阅源
 哈哈炫动,http://php.jdshipin.com/TVOD/hnyd.php?id=200000001898/460000089800010117$订阅源
 哈哈炫动,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226931/1.m3u8$订阅源
@@ -1145,40 +1137,37 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 哈哈炫动,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001232/index.m3u8$订阅源
 哈哈炫动,https://zby.130519.xyz/PLTV/11/224/3221226175/index.m3u8$订阅源
 哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-1.m3u8$订阅源
-哈哈炫动,https://stream1.freetv.fun/ipv6-ha-ha-xuan-dong-8.m3u8$订阅源
-哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-31.m3u8$订阅源
 哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-25.m3u8$订阅源
 哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-13.m3u8$订阅源
-哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-16.m3u8$订阅源
-哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-7.m3u8$订阅源
+哈哈炫动,https://stream1.freetv.fun/ipv6-ha-ha-xuan-dong-10.m3u8$订阅源
+哈哈炫动,https://stream1.freetv.fun/ipv6-ha-ha-xuan-dong-1.m3u8$订阅源
+哈哈炫动,https://ysp.lml1971.ccwu.cc/sh_hahaxuandong/playlist.m3u8$订阅源
 崇明电视台,https://pili-live-hls.wdit.com.cn/wditlive/c038f4fafbdf4f97ba74c74ad67259b931ee.m3u8$订阅源
 新闻综合,http://110.40.170.5:8890/diai/live_iptv.php?id=53&token=sfjfd78tfk$订阅源
-新闻综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shxwhd$订阅源
-新闻综合,http://38.75.136.137:98/gslb/dsdqpub/shxwhd.m3u8?auth=testpub$订阅源
 新闻综合,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8$订阅源
-新闻综合,https://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8$订阅源
+新闻综合,http://38.75.136.137:98/gslb/dsdqpub/shxwhd.m3u8?auth=testpub$订阅源
+新闻综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shxwhd$订阅源
+新闻综合,https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8$订阅源
 新闻综合,https://zby.130519.xyz/PLTV/11/224/3221226136/index.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/ipv6-xin-wen-zong-he-14.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-9.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/ipv6-xin-wen-zong-he-10.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/ipv6-xin-wen-zong-he-7.m3u8$订阅源
+新闻综合,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/651632657$订阅源
 新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-3.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/ipv6-shang-hai-xin-wen-zong-he-7.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/shang-hai-xin-wen-zong-he-12.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/ipv6-shang-hai-xin-wen-zong-he-3.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/shang-hai-xin-wen-zong-he-1.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-13.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-15.m3u8$订阅源
 新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-5.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-2.m3u8$订阅源
-新闻综合,http://t.061899.xyz/tl/tl.php?id=shxwzh$订阅源
-欢笑剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hxjchd$订阅源
+新闻综合,https://www.freetv.top/migu/651632657.m3u8?migutoken=b4a3e55048f55ec1c8fc5b509fbdf32f2dc5d255f5f218e79e84ca9a87fb9f2239927cb11b448f18285b50b81b4cd50a1354e9be5a3283375e85372798c3f3eb3ad60adf45eb5615f68eb4825f$订阅源
 欢笑剧场,http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub$订阅源
+欢笑剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hxjchd$订阅源
 欢笑剧场,https://zby.130519.xyz/PLTV/11/224/3221225771/index.m3u8$订阅源
 欢笑剧场,http://goo.bkpcp.top/mg/hxjc$订阅源
 欢笑剧场,http://z.b.bkpcp.top/m.php?id=hxjc$订阅源
 欢笑剧场,http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000002000009455/1.m3u8$订阅源
 欢笑剧场,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001193/index.m3u8$订阅源
-欢笑剧场,http://t.061899.xyz/tl/tl.php?id=hxjc$订阅源
 游戏风云,https://zby.130519.xyz/PLTV/11/224/3221226117/index.m3u8$订阅源
 游戏风云,https://zby.130519.xyz/PLTV/11/224/3221226140/index.m3u8$订阅源
 游戏风云,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001192/index.m3u8$订阅源
-游戏风云,http://t.061899.xyz/tl/tl.php?id=yxfy$订阅源
 游戏风云,http://3501776.xyz:35455/itv/5000000011000031114.m3u8?cdn=bestzb$订阅源
 游戏风云,http://nas.hssvm.com:8888/udp/225.1.1.135:5002$订阅源
 游戏风云,https://www.freetv.top/migu/790188417.m3u8?migutoken=0276ef43726b0a3df46f95059cfba0dc88fb58e0682005aef78c7fcce5c7101a4d1199cd5aa05c58eaed75bf3a107385ce216cf787ceb58c1839c276b121b05b72a1ec8d7c6f23c240511643c0$订阅源
@@ -1198,16 +1187,16 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 ☘️山东频道,#genre#
 
 ☘️江苏频道,#genre#
-优漫卡通,http://t.061899.xyz/tl/tl.php?id=ymkt$订阅源
 优漫卡通,https://stream1.freetv.fun/you-man-qia-tong-11.m3u8$订阅源
 优漫卡通,https://www.freetv.top/migu/626064703.m3u8?migutoken=7f7c4b909389a0cd5172701768041a0f3887534c4534a68bf1dc85550389e9ab156655484be16e89604513fde9da2f036ebae28d31515b0be32eb12462f5de9d9cab8f00c44671241d5c6e1356$订阅源
 优漫卡通,https://www.freetv.top/migu/626064703.m3u8?migutoken=deac6c5275081b54ad412a195e499b7c0cb8f04446b6c80aaa9d3eb1063d620261c68202d59aea05060007b58a62d5d208f16379d861d6f1627c10c9dd894f0bf7e3ca97b04696255e193e871c$订阅源
 优漫卡通,https://stream1.freetv.fun/9a50e666912cb82bd584eb50bb030b7f654275ed05a586ef3c63ac39789df94b.m3u8$订阅源
 优漫卡通,https://stream1.freetv.fun/4073fb5ec1ec48f010e1db882aeb63ddc7104c56c5c729c4d08e932d585591a8.m3u8$订阅源
 优漫卡通,https://live.chinacert.cftest5.cn/cnmg/live/626064703$订阅源
+优漫卡通,https://ysp.lml1971.ccwu.cc/js_ymkt/playlist.m3u8$订阅源
 优漫卡通,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/626064703$订阅源
 优漫卡通,http://3501776.xyz:35455/itv/1000000002000010063.m3u8?cdn=ystenlive$订阅源
-优漫卡通,https://ysp.lml1971.ccwu.cc/js_ymkt/playlist.m3u8$订阅源
+优漫卡通,http://xch819.cn:7788/626064703$订阅源
 涟水电视台综合,rtmp://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw$订阅源
 涟水电视台综合,https://lianshui-tv-hls.cm.jstv.com:443/lianshui-tv/lsxw.m3u8$订阅源
 涟水电视台综合,http://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw.m3u8?zjiangsd$订阅源
@@ -1236,18 +1225,18 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 东方影视,https://zby.130519.xyz/PLTV/11/224/3221225744/index.m3u8$订阅源
 东方影视,https://live.chinacert.cftest5.cn/cnmg/live/617290047$订阅源
 东方影视,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001016/index.m3u8$订阅源
-东方影视,http://t.061899.xyz/tl/tl.php?id=dfys$订阅源
-东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-3.m3u8$订阅源
-东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-2.m3u8$订阅源
-东方影视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/617290047$订阅源
 东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-9.m3u8$订阅源
-东方影视,https://t.freetv.fun/live/dong-fang-ying-shi-1.m3u8$订阅源
-东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-8.m3u8$订阅源
-东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-6.m3u8$订阅源
-东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-12.m3u8$订阅源
 东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-4.ctv$订阅源
+东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-8.m3u8$订阅源
 东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-6.ctv$订阅源
 东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-1.m3u8$订阅源
+东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-12.m3u8$订阅源
+东方影视,https://www.freetv.top/migu/617290047.m3u8?migutoken=86c02ad0875d5cc49d77bcc8bdb628f2c9d508ffc323b964a03c8f92dde4afafa0345cf5a8fefbdf915c748e3d11c6c18e27ae1e21a609cec31a45e6c437db26a7a243625f9cf35c271171a22c$订阅源
+东方影视,https://stream1.freetv.fun/dong-fang-ying-shi-13.m3u8$订阅源
+东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-3.m3u8$订阅源
+东方影视,https://t.freetv.fun/live/dong-fang-ying-shi-1.m3u8$订阅源
+东方影视,https://stream1.freetv.fun/ipv6-dong-fang-ying-shi-5.m3u8$订阅源
+东方影视,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/617290047$订阅源
 东方财经,https://zby.130519.xyz/PLTV/11/224/3221226134/index.m3u8$订阅源
 东方财经,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001318/index.m3u8$订阅源
 东方财经,http://[2409:8087:5e00:24::2d]:6610/000000001000/1/5000000007000010003/index.m3u8?channel-id=bestzb&Contentid=5000000007000010003&livemode=1&stbId=3$订阅源
@@ -1257,29 +1246,28 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 卡酷动画,https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8$订阅源
 卡酷动画,http://[2409:8087:1a15:10d1::33]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8$订阅源
 卡酷动画,http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8$订阅源
-卡酷少儿,http://sagrad.org:8181/3m1080p/btvkk.m3u8$订阅源
-卡酷少儿,http://204.12.221.218:8181/3m1080p/btvkk.m3u8$订阅源
 卡酷少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk$订阅源
-卡酷少儿,http://38.75.136.137:98/gslb/dsdqpub/btvkk.m3u8?auth=testpub$订阅源
+卡酷少儿,http://sagrad.org:8181/3m1080p/btvkk.m3u8$订阅源
 卡酷少儿,http://192.151.150.154/live/btvkk.m3u8$订阅源
+卡酷少儿,http://204.12.221.218:8181/3m1080p/btvkk.m3u8$订阅源
+卡酷少儿,http://38.75.136.137:98/gslb/dsdqpub/btvkk.m3u8?auth=testpub$订阅源
+卡酷少儿,http://198.204.228.26/live/btvkk.m3u8$订阅源
 卡酷少儿,http://107.150.60.122/live/btvkk.m3u8$订阅源
 卡酷少儿,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001245/index.m3u8$订阅源
 卡酷少儿,https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8$订阅源
 卡酷少儿,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8$订阅源
 卡酷少儿,https://stream1.freetv.fun/dcbc7525aff33fe5ac2363981c8fc101d4f0d9d7cd0796427ac956214b9230a4.m3u8$订阅源
 卡酷少儿,https://stream1.freetv.fun/9f120845043130d2f249edcd09bb0a6de8d10054063288989272dfa7879b9228.m3u8$订阅源
-卡酷少儿,http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8$订阅源
 卡酷少儿,http://[2409:8087:1a15:10d1::33]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8$订阅源
-卡酷少儿,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225654/index.m3u8$订阅源
 卡酷少儿,http://[2409:8087:1a01:df::4077]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225654/index.m3u8$订阅源
-四海钓鱼,http://t.061899.xyz/tl/tl.php?id=shdy$订阅源
+卡酷少儿,http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8$订阅源
 
 ☘️天津频道,#genre#
 
 ☘️山西频道,#genre#
-定襄综合,http://lbyzztfe.live.sxmty.com:80/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8$订阅源
 
 ☘️内蒙古频道,#genre#
+内蒙农牧,http://play1-qk.nmtv.cn/live/1769652168071023.m3u8$订阅源
 内蒙经济,https://ls.qingting.fm/live/1885/64k.m3u8$订阅源
 
 ☘️辽宁频道,#genre#
@@ -1288,9 +1276,12 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 长白朝语,http://hplayer1.juyun.tv:80/camera/11344136.m3u8$订阅源
 
 ☘️安徽频道,#genre#
+广德生活,https://live.gdtv.ah.cn/live/newsTV.m3u8$订阅源
 广西国际,http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub$订阅源
 广西国际,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxgj$订阅源
 广西国际,http://192.151.150.154/live/gxgj.m3u8$订阅源
+广西国际,http://107.150.60.122/live/gxgj.m3u8$订阅源
+广西国际,http://198.204.228.26/live/gxgj.m3u8$订阅源
 广西国际,https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8$订阅源
 祁门综合,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd$订阅源
 邵氏影院,http://www.goodiptv.club/douyu/4246519$订阅源
@@ -1302,18 +1293,17 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian,$订阅源
 
 ☘️四川频道,#genre#
-乐至综合,http://175.155.106.72:89/live1/live1.m3u8?zsicd$订阅源
+乐至综合,http://175.155.106.72:89/live1/live1.m3u8?zsicd;http://rmlive.lzxrmtzx.com/live1/live1.m3u8?zsicd$订阅源
+名山综合,https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8$订阅源
 沐川综合,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd$订阅源
+荥经综合,https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8$订阅源
 荥经综合,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8$订阅源
-荥经综合,https://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8$订阅源
 营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8$订阅源
 营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd$订阅源
-金川新闻综合,http://live.jinchuanrmt.com:90/live/zhxw.m3u8$订阅源
 金川新闻综合,http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd$订阅源
 金川新闻综合,https://stream1.freetv.fun/jin-chuan-xin-wen-zong-he-2.m3u8$订阅源
 金川新闻综合,https://stream1.freetv.fun/jin-chuan-xin-wen-zong-he-3.m3u8$订阅源
 金川新闻综合,https://stream1.freetv.fun/jin-chuan-xin-wen-zong-he-4.m3u8$订阅源
-青川综合,http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8$订阅源
 
 ☘️云南频道,#genre#
 鬼吹灯之精绝古城,https://live.metshop.top/huya/11352871$订阅源
@@ -1323,6 +1313,7 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 田东综合,http://pulls.myun.tv/live/0dkp33j5.m3u8$订阅源
 
 ☘️甘肃频道,#genre#
+西峰综合,http://play.kankanlive.com/live/1683944827526991.m3u8$订阅源
 金川新闻综合,https://stream1.freetv.fun/jin-chuan-xin-wen-zong-he-2.m3u8$订阅源
 金川新闻综合,https://stream1.freetv.fun/jin-chuan-xin-wen-zong-he-3.m3u8$订阅源
 金川新闻综合,https://stream1.freetv.fun/jin-chuan-xin-wen-zong-he-4.m3u8$订阅源
@@ -1331,6 +1322,8 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 
 ☘️宁夏频道,#genre#
 大立电视台,http://www.dalitv.com.tw:4568/live/dali/index.m3u8$订阅源
+营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8$订阅源
+营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd$订阅源
 
 ☘️新疆频道,#genre#
 
@@ -1345,19 +1338,17 @@ HOY 资讯台,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8$订阅源
 五星体育,https://t.freetv.fun/live/wu-xing-ti-yu.m3u8$订阅源
 五星体育,https://stream1.freetv.fun/wu-xing-ti-yu-4.m3u8$订阅源
 五星体育,https://t.freetv.fun/live/wu-xing-ti-yu-4.m3u8$订阅源
-五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-7.m3u8$订阅源
+五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-10.m3u8$订阅源
 五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-1.m3u8$订阅源
+五星体育,https://stream1.freetv.fun/wu-xing-ti-yu-10.m3u8$订阅源
 五星体育,https://stream1.freetv.fun/wu-xing-ti-yu-13.ctv$订阅源
 五星体育,https://cdn.qd.je/163189/wxty$订阅源
-五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-6.m3u8$订阅源
-五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-14.m3u8$订阅源
-五星体育,https://stream1.freetv.fun/wu-xing-ti-yu-11.m3u8$订阅源
-四海钓鱼,http://t.061899.xyz/tl/tl.php?id=shdy$订阅源
+五星体育,https://stream1.freetv.fun/ipv6-wu-xing-ti-yu-2.m3u8$订阅源
+五星体育,https://stream1.freetv.fun/wu-xing-ti-yu-13.m3u8$订阅源
 
 🎬电影频道,#genre#
-1905电影网,http://php.jdshipin.com:8880/1905.php?id=1905dy$订阅源
-AMC电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$订阅源
 amc电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$订阅源
+AMC电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$订阅源
 刘德华电影,https://live.metshop.top/huya/11342424$订阅源
 功夫电影,https://live.metshop.top/huya/11352941$订阅源
 古天乐电影,https://live.metshop.top/huya/29982675$订阅源
@@ -1376,7 +1367,6 @@ amc电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$�
 欢笑剧场,http://z.b.bkpcp.top/m.php?id=hxjc$订阅源
 欢笑剧场,http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000002000009455/1.m3u8$订阅源
 欢笑剧场,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001193/index.m3u8$订阅源
-欢笑剧场,http://t.061899.xyz/tl/tl.php?id=hxjc$订阅源
 武侠电影,https://live.metshop.top/huya/11342427$订阅源
 沈腾电影,https://live.metshop.top/huya/11601968$订阅源
 沈腾电影,http://live.ottiptv.cc/huya/11601968$订阅源
@@ -1384,8 +1374,8 @@ amc电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$�
 玄幻电影,https://live.metshop.top/huya/11342414$订阅源
 王晶电影,https://live.metshop.top/huya/11602058$订阅源
 甄子丹电影,https://live.metshop.top/huya/11352935$订阅源
-电影最TOP,https://live.metshop.top/huya/29982676$订阅源
 电影最top,https://live.metshop.top/huya/11774959$订阅源
+电影最TOP,https://live.metshop.top/huya/29982676$订阅源
 罪犯电影,https://live.metshop.top/huya/11352962$订阅源
 谍战电影,https://live.metshop.top/huya/21059585$订阅源
 贺岁电影,https://live.metshop.top/huya/11601986$订阅源
@@ -1404,16 +1394,16 @@ amc电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$�
 龙华电影,http://8.fast.hidns.vip/163189/lhdy$订阅源
 
 🪁动画少儿,#genre#
-优漫卡通,http://t.061899.xyz/tl/tl.php?id=ymkt$订阅源
 优漫卡通,https://stream1.freetv.fun/you-man-qia-tong-11.m3u8$订阅源
 优漫卡通,https://www.freetv.top/migu/626064703.m3u8?migutoken=7f7c4b909389a0cd5172701768041a0f3887534c4534a68bf1dc85550389e9ab156655484be16e89604513fde9da2f036ebae28d31515b0be32eb12462f5de9d9cab8f00c44671241d5c6e1356$订阅源
 优漫卡通,https://www.freetv.top/migu/626064703.m3u8?migutoken=deac6c5275081b54ad412a195e499b7c0cb8f04446b6c80aaa9d3eb1063d620261c68202d59aea05060007b58a62d5d208f16379d861d6f1627c10c9dd894f0bf7e3ca97b04696255e193e871c$订阅源
 优漫卡通,https://stream1.freetv.fun/9a50e666912cb82bd584eb50bb030b7f654275ed05a586ef3c63ac39789df94b.m3u8$订阅源
 优漫卡通,https://stream1.freetv.fun/4073fb5ec1ec48f010e1db882aeb63ddc7104c56c5c729c4d08e932d585591a8.m3u8$订阅源
 优漫卡通,https://live.chinacert.cftest5.cn/cnmg/live/626064703$订阅源
+优漫卡通,https://ysp.lml1971.ccwu.cc/js_ymkt/playlist.m3u8$订阅源
 优漫卡通,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/626064703$订阅源
 优漫卡通,http://3501776.xyz:35455/itv/1000000002000010063.m3u8?cdn=ystenlive$订阅源
-优漫卡通,https://ysp.lml1971.ccwu.cc/js_ymkt/playlist.m3u8$订阅源
+优漫卡通,http://xch819.cn:7788/626064703$订阅源
 卡酷动画,https://zby.130519.xyz/PLTV/11/224/3221226019/index.m3u8$订阅源
 卡酷动画,http://[2409:8087:1a15:10d1::33]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8$订阅源
 卡酷动画,http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8$订阅源
@@ -1422,25 +1412,25 @@ amc电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$�
 卡酷少儿,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8$订阅源
 卡酷少儿,https://stream1.freetv.fun/dcbc7525aff33fe5ac2363981c8fc101d4f0d9d7cd0796427ac956214b9230a4.m3u8$订阅源
 卡酷少儿,https://stream1.freetv.fun/9f120845043130d2f249edcd09bb0a6de8d10054063288989272dfa7879b9228.m3u8$订阅源
-卡酷少儿,http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8$订阅源
 卡酷少儿,http://[2409:8087:1a15:10d1::33]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8$订阅源
-卡酷少儿,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225654/index.m3u8$订阅源
 卡酷少儿,http://[2409:8087:1a01:df::4077]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225654/index.m3u8$订阅源
+卡酷少儿,http://[2409:8087:5e08:25::16]:6610/200000001898/460000089800010081/1.m3u8$订阅源
+卡酷少儿,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221225654/index.m3u8$订阅源
 嘉佳卡通,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001227/index.m3u8$订阅源
 嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-2.ctv$订阅源
 嘉佳卡通,https://live.chinacert.cftest5.cn/cnmg/live/614952364$订阅源
 嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-1.m3u8$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-7.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-23.m3u8$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-21.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-30.m3u8$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-14.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-27.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-20.m3u8$订阅源
 嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-25.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-4.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-19.ctv$订阅源
-嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-15.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-23.m3u8$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-22.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-6.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-14.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-12.ctv$订阅源
+嘉佳卡通,https://www.freetv.top/migu/614952364.m3u8?migutoken=5a8d74ae8c44a9192ca4c8d2dda16dc064f19e693d949833720d678071b996b52c1f2f79dce5e67561950b88d9ac8dcee4ef2f8aeed8993e2c6a44393610b740627912b5132509561815f1eba0$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-30.m3u8$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-21.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-34.ctv$订阅源
+嘉佳卡通,https://stream1.freetv.fun/jia-jia-qia-tong-18.ctv$订阅源
 金鹰卡通,https://zby.130519.xyz/PLTV/11/224/3221226094/index.m3u8$订阅源
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-22.m3u8$订阅源
 金鹰卡通,https://stream1.freetv.fun/jin-ying-qia-tong-34.m3u8$订阅源
@@ -1459,23 +1449,23 @@ amc电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$�
 龙华卡通,https://cdn8.163189.xyz/live/lhkt/stream.m3u8$订阅源
 
 🎞️纪实频道,#genre#
-之江纪录,https://ysp.lml1971.ccwu.cc/zj_zhijiangjilu/playlist.m3u8$订阅源
 之江纪录,http://zwebl02.cztv.com/live/channel121080P.m3u8?auth_key=2524708799-0-0-c33efdd495bcdd2ddc42e7c408405037$订阅源
+之江纪录,https://ysp.lml1971.ccwu.cc/zj_zhijiangjilu/playlist.m3u8$订阅源
 求索纪录,http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032052/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-5.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-12.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-13.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-18.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-17.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-10.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-8.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-19.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/ipv6-qiu-suo-ji-lu-5.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-4.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-14.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/ipv6-qiu-suo-ji-lu-6.m3u8$订阅源
 求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-1.m3u8$订阅源
-求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-15.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/ipv6-qiu-suo-ji-lu-6.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-12.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-7.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-3.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-4.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-10.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-19.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-11.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-18.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-13.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-17.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-8.m3u8$订阅源
+求索纪录,https://stream1.freetv.fun/qiu-suo-ji-lu-2.m3u8$订阅源
 纪实科教,http://[2409:8087:2001:20:2800:0:df6e:eb0e]/wh7f454c46tw1542052607_1430934483/ott.mobaibox.com/PLTV/3/224/3221227699/index.m3u8?icpid=3&RTS=1669704438&from=40&popid=40&hms_devid=2111&prioritypopid=40&vqe=3$订阅源
 金鹰纪实,http://iptv.huuc.edu.cn/hls/gedocu.m3u8$订阅源
 金鹰纪实,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226667/1.m3u8$订阅源
@@ -1483,53 +1473,50 @@ amc电影,http://4gtv.cnlive.club/channel/n4f2af9e/index.m3u8?q=1782639885837$�
 金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-35.m3u8$订阅源
 金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-22.ctv$订阅源
 金鹰纪实,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001230/index.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-9.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-30.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-10.ctv$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-7.ctv$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-24.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-13.ctv$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-1.ctv$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-29.m3u8$订阅源
-金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-gao-qing-3.m3u8$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-2.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-11.m3u8$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-21.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-32.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-41.m3u8$订阅源
+金鹰纪实,https://stream1.freetv.fun/ipv6-jin-ying-ji-shi-20.m3u8$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-24.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-20.ctv$订阅源
+金鹰纪实,https://stream1.freetv.fun/jin-ying-ji-shi-6.m3u8$订阅源
 
 📰新闻频道,#genre#
-NOW新闻,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts$订阅源
-NOW新闻,http://cdn.163189.xyz/163189/now$订阅源
-NOW新闻,https://fast.hidns.vip/163189/now$订阅源
-NOW新闻,https://cdn.123.rr.kg/163189/now$订阅源
+Now新闻,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts$订阅源
 Now新闻,http://cdn.163189.xyz/163189/now$订阅源
 Now新闻,https://fast.hidns.vip/163189/now$订阅源
 Now新闻,https://cdn.123.rr.kg/163189/now$订阅源
+NOW新闻,http://cdn.163189.xyz/163189/now$订阅源
+NOW新闻,https://fast.hidns.vip/163189/now$订阅源
+NOW新闻,https://cdn.123.rr.kg/163189/now$订阅源
 新闻综合,https://zby.130519.xyz/PLTV/11/224/3221226136/index.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/ipv6-xin-wen-zong-he-14.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-3.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/ipv6-shang-hai-xin-wen-zong-he-7.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/shang-hai-xin-wen-zong-he-12.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/ipv6-shang-hai-xin-wen-zong-he-3.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/shang-hai-xin-wen-zong-he-1.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-5.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-2.m3u8$订阅源
-新闻综合,http://t.061899.xyz/tl/tl.php?id=shxwzh$订阅源
-新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-15.m3u8$订阅源
-新闻综合,https://ysp.lml1971.ccwu.cc/sh_xinwen/playlist.m3u8$订阅源
-新闻综合,https://stream1.freetv.fun/ipv6-xin-wen-zong-he-10.m3u8$订阅源
 新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-9.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/ipv6-xin-wen-zong-he-10.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/ipv6-xin-wen-zong-he-7.m3u8$订阅源
 新闻综合,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/651632657$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-3.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-13.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-15.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-5.m3u8$订阅源
+新闻综合,https://www.freetv.top/migu/651632657.m3u8?migutoken=b4a3e55048f55ec1c8fc5b509fbdf32f2dc5d255f5f218e79e84ca9a87fb9f2239927cb11b448f18285b50b81b4cd50a1354e9be5a3283375e85372798c3f3eb3ad60adf45eb5615f68eb4825f$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-14.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/xin-wen-zong-he-1.ctv$订阅源
+新闻综合,https://stream1.freetv.fun/shang-hai-xin-wen-zong-he-2.m3u8$订阅源
+新闻综合,https://stream1.freetv.fun/ipv6-xin-wen-zong-he-14.m3u8$订阅源
+新闻综合,https://live.chinacert.cftest5.cn/cnmg/live/651632657$订阅源
 
 🎮游戏频道,#genre#
 游戏风云,https://zby.130519.xyz/PLTV/11/224/3221226117/index.m3u8$订阅源
 游戏风云,https://zby.130519.xyz/PLTV/11/224/3221226140/index.m3u8$订阅源
 游戏风云,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001192/index.m3u8$订阅源
-游戏风云,http://t.061899.xyz/tl/tl.php?id=yxfy$订阅源
 游戏风云,http://3501776.xyz:35455/itv/5000000011000031114.m3u8?cdn=bestzb$订阅源
 游戏风云,http://nas.hssvm.com:8888/udp/225.1.1.135:5002$订阅源
 游戏风云,https://www.freetv.top/migu/790188417.m3u8?migutoken=0276ef43726b0a3df46f95059cfba0dc88fb58e0682005aef78c7fcce5c7101a4d1199cd5aa05c58eaed75bf3a107385ce216cf787ceb58c1839c276b121b05b72a1ec8d7c6f23c240511643c0$订阅源
 游戏风云,https://www.freetv.top/migu/790188417.m3u8?migutoken=4bb23a171d4d63d4362dfba9a795c0f4ae95e2190f17a502e900947df23bda8e7a18b21aa9e6b578071ed4ced654a44a80d0fb8970ac8330432d19255fb721f3c1ee552fa186e2c9427e18e082$订阅源
 
 🔢高清4K频道,#genre#
-CCTV-4欧洲高清,http://t.061899.xyz/tl/tl.php?id=cctv4o$订阅源
-CCTV-4美洲高清,http://t.061899.xyz/tl/tl.php?id=cctv4m$订阅源
 CGTN 俄语高清,https://0472.org/hls/cgtne.m3u8$订阅源
 CGTN 法语高清,https://0472.org/hls/cgtnf.m3u8$订阅源
 CGTN 法语高清,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002827/index.m3u8?virtualDomain=yinhe.live_hls.zte.com$订阅源
@@ -1537,7 +1524,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 东南卫视高清,http://iptv.huuc.edu.cn/hls/dnhd.m3u8$订阅源
 东南卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226991/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EQ6F5Mjgs0tJyEArWFL3vQA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 东南卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb0a]/wh7f454c46tw2900649569_-743777193/ott.mobaibox.com/PLTV/3/224/3221227670/index.m3u8?icpid=3&RTS=1669701501&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3$订阅源
-东南卫视高清,http://t.061899.xyz/tl/tl.php?id=dnws$订阅源
 东南卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225745/index.m3u8$订阅源
 东南卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001201/index.m3u8$订阅源
 东南卫视高清,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$订阅源
@@ -1549,12 +1535,12 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 东南卫视高清,http://b.xiongnas.top:8888/rtp/239.3.1.156:8148$订阅源
 东南卫视高清,http://www.huijie5421.cn:8800/rtp/239.49.8.112:8000$订阅源
 东南卫视高清,http://0000505.xyz:8888/rtp/239.76.245.190:1234$订阅源
+东南卫视高清,http://0000505.xyz:8888/rtp/239.76.252.190:9000$订阅源
 东方卫视4K,http://110.40.170.5:8890/diai/live_iptv.php?id=20&token=sfjfd78tfk$订阅源
-东方卫视4K,http://110.72.84.47:808/hls/1004/index.m3u8$订阅源
+东方卫视4K,http://192.151.150.154/live/dfwshd.m3u8$订阅源
 东方卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226898/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0uh4lyjjBCCN7TCq21vSIQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 东方卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw2542426131_1585848046/ott.mobaibox.com/PLTV/3/224/3221227511/index.m3u8?icpid=3&RTS=1668597336&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
 东方卫视高清,http://iptv.huuc.edu.cn/hls/dfhd.m3u8$订阅源
-东方卫视高清,http://t.061899.xyz/tl/tl.php?id=dfws$订阅源
 东方卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225725/index.m3u8$订阅源
 东方卫视高清,https://zby.130519.xyz/PLTV/11/224/3221226106/index.m3u8$订阅源
 东方卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001013/index.m3u8$订阅源
@@ -1566,6 +1552,7 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 东方卫视高清,http://b.xiongnas.top:8888/rtp/239.3.1.136:8032$订阅源
 东方卫视高清,http://www.huijie5421.cn:8800/rtp/239.49.8.17:9606$订阅源
 东方卫视高清,http://0000505.xyz:8888/rtp/239.76.246.186:1234$订阅源
+东方卫视高清,http://0000505.xyz:8888/rtp/239.76.253.186:9000$订阅源
 兵团卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001066/index.m3u8$订阅源
 兵团卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8$订阅源
 兵团卫视高清,https://iptv.catvod.com/catvod.php?id=btws$订阅源
@@ -1575,7 +1562,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 兵团卫视高清,https://stream1.freetv.fun/bing-tuan-wei-shi-45.m3u8$订阅源
 兵团卫视高清,https://stream1.freetv.fun/bing-tuan-wei-shi-42.m3u8$订阅源
 内蒙古卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227018/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErN_hoRDwApMKnJqiNHvn9w%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-内蒙古卫视高清,http://t.061899.xyz/tl/tl.php?id=nmws$订阅源
 内蒙古卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001068/index.m3u8$订阅源
 内蒙古卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225634/index.m3u8$订阅源
 内蒙古卫视高清,https://iptv.catvod.com/catvod.php?id=nmws$订阅源
@@ -1592,9 +1578,9 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 凤凰香港高清,https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8$订阅源
 凤凰香港高清,http://[2409:8087:2001:20:2800:0:df6e:eb1d]:80/ott.mobaibox.com/PLTV/1/224/3221228530/1.m3u8$订阅源
 凤凰香港高清,https://cdn6.cc.cd/163189/fhhk$订阅源
-凤凰香港高清,https://epg.pw/stream/8770e89223a086eb1b8a0c931e42296d772a8069ad3eb72540e0c434e7cb3e93.m3u8$订阅源
-凤凰香港高清,https://cdn.qd.je/163189/fhhk$订阅源
 凤凰香港高清,https://cdn.qd.je/163189.php?id=fhhk$订阅源
+凤凰香港高清,https://cdn.qd.je/163189/fhhk$订阅源
+凤凰香港高清,https://epg.pw/stream/8770e89223a086eb1b8a0c931e42296d772a8069ad3eb72540e0c434e7cb3e93.m3u8$订阅源
 凤凰香港高清,https://stream1.freetv.fun/feng-huang-xiang-gang-6.ctv$订阅源
 凤凰香港高清,https://stream1.freetv.fun/feng-huang-xiang-gang-3.ctv$订阅源
 凤凰香港高清,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fhhk$订阅源
@@ -1620,7 +1606,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 吉林卫视高清,https://zby.130519.xyz/PLTV/11/224/3221226149/index.m3u8$订阅源
 吉林卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227015/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EW5-3AVdwD5KlUpuA4mz7Cg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 吉林卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw1874077489_789689702/ott.mobaibox.com/PLTV/3/224/3221228130/index.m3u8?icpid=3&RTS=1669700475&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3$订阅源
-吉林卫视高清,http://t.061899.xyz/tl/tl.php?id=jlws$订阅源
 吉林卫视高清,https://zby.130519.xyz/PLTV/11/224/3221226082/index.m3u8$订阅源
 吉林卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001225/index.m3u8$订阅源
 吉林卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8$订阅源
@@ -1632,6 +1617,7 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 吉林卫视高清,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/947472500$订阅源
 吉林卫视高清,http://nas.hssvm.com:8888/udp/225.1.2.26:5002$订阅源
 吉林卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/yinhe/88888888/8/3221226397/index.m3u8$订阅源
+吉林卫视高清,http://[2409:8087:1a01:df::4077]:80/ottrrs.hl.chinamobile.com/yinhe/88888888/8/3221226397/index.m3u8$订阅源
 咪咕直播4K-1,http://[2409:8087:1a01:df::4001]/PLTV/88888888/224/3221225655/index.m3u8$订阅源
 咪咕直播4K-2,http://[2409:8087:1a01:df::4005]/PLTV/88888888/224/3221225651/index.m3u8$订阅源
 天津卫视高清,http://iptv.huuc.edu.cn/hls/tjhd.m3u8$订阅源
@@ -1650,7 +1636,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 天津卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8$订阅源
 天津卫视高清,http://[2409:8087:1a01:df::4077]:80/ottrrs.hl.chinamobile.com/yinhe/88888888/224/3221226459/index.m3u8$订阅源
 宁夏卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227003/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ESco1zinvdUYzleEkXYhIvA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-宁夏卫视高清,http://t.061899.xyz/tl/tl.php?id=nxws$订阅源
 宁夏卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001074/index.m3u8$订阅源
 宁夏卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8$订阅源
 宁夏卫视高清,https://iptv.catvod.com/catvod.php?id=nxws$订阅源
@@ -1680,7 +1665,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 山东卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226957/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjW26v5VaHGy1jQuIA-4EbA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 山东卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb10]/wh7f454c46tw2848465480_1677095697/ott.mobaibox.com/PLTV/3/224/3221227517/index.m3u8?icpid=3&RTS=1668597642&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3$订阅源
 山东卫视高清,http://iptv.huuc.edu.cn/hls/sdhd.m3u8$订阅源
-山东卫视高清,http://t.061899.xyz/tl/tl.php?id=sdws$订阅源
 山东卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225733/index.m3u8$订阅源
 山东卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001028/index.m3u8$订阅源
 山东卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8$订阅源
@@ -1692,12 +1676,13 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 山东卫视高清,https://ysp.lml1971.ccwu.cc/sd_sdtv/playlist.m3u8$订阅源
 山东卫视高清,http://nas.hssvm.com:8888/udp/225.1.1.148:5002$订阅源
 山东卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8$订阅源
+山东卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/yinhe/88888888/224/3221226456/index.m3u8$订阅源
 广东卫视4K,http://110.40.170.5:8890/diai/live_iptv.php?id=27&token=sfjfd78tfk$订阅源
+广东卫视4K,http://110.72.84.47:808/hls/11/index.m3u8$订阅源
 广东卫视高清,https://hls-gateway.vpstv.net/streams/476943.m3u8$订阅源
 广东卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226961/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E2MGyx659D_aaDPP0qt3NgA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 广东卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw2917484419_-1632335828/ott.mobaibox.com/PLTV/3/224/3221227476/index.m3u8?icpid=3&RTS=1668597711&from=40&popid=40&hms_devid=2039&prioritypopid=40&vqe=3$订阅源
 广东卫视高清,http://iptv.huuc.edu.cn/hls/gdhd.m3u8$订阅源
-广东卫视高清,http://t.061899.xyz/tl/tl.php?id=gdws$订阅源
 广东卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225731/index.m3u8$订阅源
 广东卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001032/index.m3u8$订阅源
 广东卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8$订阅源
@@ -1708,13 +1693,13 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 广东卫视高清,http://b.xiongnas.top:8888/rtp/239.3.1.142:8048$订阅源
 广东卫视高清,http://www.huijie5421.cn:8800/rtp/239.49.8.13:9422$订阅源
 广东卫视高清,http://0000505.xyz:8888/rtp/239.76.252.189:9000$订阅源
+广东卫视高清,http://0000505.xyz:8888/rtp/239.76.245.189:1234$订阅源
 新疆卫视高清,http://goo.bkpcp.top/mg/xjws$订阅源
 新疆卫视高清,http://[2409:8087:1a0a:df::404b]/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221225635/index.m3u8$订阅源
 新疆卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb0b]/wh7f454c46tw993550557_162751766/ott.mobaibox.com/PLTV/3/224/3221228290/index.m3u8?icpid=3&RTS=1668604377&from=40&popid=40&hms_devid=2038&prioritypopid=40&vqe=3$订阅源
 新疆卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226460/index.m3u8$订阅源
 新疆卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226546/1.m3u8$订阅源
 新疆卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227011/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ExAUu61iVvo_xYbANWJhgXw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-新疆卫视高清,http://t.061899.xyz/tl/tl.php?id=xjws$订阅源
 新疆卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001065/index.m3u8$订阅源
 新疆卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8$订阅源
 新疆卫视高清,https://iptv.catvod.com/catvod.php?id=xjws$订阅源
@@ -1727,26 +1712,26 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 欢笑剧场4K,http://z.b.bkpcp.top/m.php?id=hxjc$订阅源
 欢笑剧场4K,http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000002000009455/1.m3u8$订阅源
 欢笑剧场4K,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001193/index.m3u8$订阅源
-欢笑剧场4K,http://t.061899.xyz/tl/tl.php?id=hxjc$订阅源
 求索纪录4K,http://[2409:8087:7001:20:1000::95]:6610/000000001000/6000000002000032052/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-5.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-12.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-13.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-18.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-17.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-10.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-8.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-19.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/ipv6-qiu-suo-ji-lu-5.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-4.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-14.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/ipv6-qiu-suo-ji-lu-6.m3u8$订阅源
 求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-1.m3u8$订阅源
-求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-15.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/ipv6-qiu-suo-ji-lu-6.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-12.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-7.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-3.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-4.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-10.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-19.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-11.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-18.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-13.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-17.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-8.m3u8$订阅源
+求索纪录4K,https://stream1.freetv.fun/qiu-suo-ji-lu-2.m3u8$订阅源
+江苏卫视4K,http://8.138.7.223/tv/jsws4k.php$订阅源
+江苏卫视4K,http://8.138.7.223/tv/jsws4k.php$订阅源
 江苏卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226897/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0BmO6uHF7WFoTed__Xr3NQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 江苏卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw2983110475_-1591539074/ott.mobaibox.com/PLTV/3/224/3221228097/index.m3u8?icpid=3&RTS=1668597777&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3$订阅源
 江苏卫视高清,http://iptv.huuc.edu.cn/hls/jshd.m3u8$订阅源
-江苏卫视高清,http://t.061899.xyz/tl/tl.php?id=jsws$订阅源
 江苏卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225720/index.m3u8$订阅源
 江苏卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001033/index.m3u8$订阅源
 江苏卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226310/index.m3u8$订阅源
@@ -1758,10 +1743,10 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 江苏卫视高清,http://www.huijie5421.cn:8800/rtp/239.49.8.16:9602$订阅源
 江苏卫视高清,http://0000505.xyz:8888/rtp/239.76.253.181:9000$订阅源
 江苏卫视高清,http://0000505.xyz:8888/rtp/239.76.246.181:1234$订阅源
+江苏卫视高清,http://a.xiongnas.top:8888/rtp/239.3.1.135:8028$订阅源
 江西卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226956/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Ei6ZIpVizXlewg-YfGvH8dA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 江西卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw1965546073_-1364170119/ott.mobaibox.com/PLTV/3/224/3221228109/index.m3u8?icpid=3&RTS=1669700566&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
 江西卫视高清,http://iptv.huuc.edu.cn/hls/jxhd.m3u8$订阅源
-江西卫视高清,http://t.061899.xyz/tl/tl.php?id=jxws$订阅源
 江西卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225740/index.m3u8$订阅源
 江西卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001034/index.m3u8$订阅源
 江西卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8$订阅源
@@ -1773,6 +1758,7 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 江西卫视高清,http://0000505.xyz:8888/rtp/239.76.252.225:9000$订阅源
 江西卫视高清,http://0000505.xyz:8888/rtp/239.76.245.225:1234$订阅源
 江西卫视高清,http://a.xiongnas.top:8888/rtp/239.3.1.123:8164$订阅源
+江西卫视高清,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/jxws$订阅源
 河北卫视高清,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 河北卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227014/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErSGjhI3DMaaAASPrbQJYTg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 河北卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb05]/wh7f454c46tw1698524218_988816054/ott.mobaibox.com/PLTV/3/224/3221228106/index.m3u8?icpid=3&RTS=1669700299&from=40&popid=40&hms_devid=2041&prioritypopid=40&vqe=3$订阅源
@@ -1789,7 +1775,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 河北卫视高清,http://0000505.xyz:8888/rtp/239.76.252.199:9000$订阅源
 河北卫视高清,http://a.xiongnas.top:8888/rtp/239.3.1.148:8072$订阅源
 河南卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb17]/wh7f454c46tw1784575403_-1712002709/ott.mobaibox.com/PLTV/3/224/3221228221/index.m3u8?icpid=3&RTS=1669700385&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
-河南卫视高清,http://t.061899.xyz/tl/tl.php?id=hnws$订阅源
 河南卫视高清,https://zby.130519.xyz/PLTV/11/224/3221226132/index.m3u8$订阅源
 河南卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001222/index.m3u8$订阅源
 河南卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8$订阅源
@@ -1801,8 +1786,9 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 河南卫视高清,http://0000505.xyz:8888/rtp/239.76.246.203:1234$订阅源
 河南卫视高清,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=186c895f0b5d770bb7c96f80a08ddf90&wsTime=1786856454$订阅源
 河南卫视高清,https://stream1.freetv.fun/14c0efa0b69afff8af801b538a27a783845acdb87174717d8871a5fa9de187e0.m3u8$订阅源
-河南卫视高清,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=9813ca891df5f1da4b7fa2b9af68bfcd&wsTime=1795849421$订阅源
+河南卫视高清,http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=4a202c31e377d27d90c5eb4e49774a67&wsTime=1795932188$订阅源
 河南卫视高清,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/henanws$订阅源
+河南卫视高清,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/790187291$订阅源
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 浙江卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226899/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ETYfTgTra_pUx2cPrgZ_BDw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 浙江卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw1197826796_-265147758/ott.mobaibox.com/PLTV/3/224/3221227491/index.m3u8?icpid=3&RTS=1669699798&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3$订阅源
@@ -1822,7 +1808,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 海南卫视高清,https://zby.130519.xyz/PLTV/11/224/3221226154/index.m3u8$订阅源
 海南卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227029/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EEuBMjt2kLMD8fAO7QYER7Q%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 海南卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001183/index.m3u8$订阅源
-海南卫视高清,http://t.061899.xyz/tl/tl.php?id=hinws$订阅源
 海南卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8$订阅源
 海南卫视高清,http://api.kkitv.itv888.cn:8080/hls/c1cajhsgba8/index.m3u8$订阅源
 海南卫视高清,https://iptv.catvod.com/catvod.php?id=hinws$订阅源
@@ -1834,6 +1819,9 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 海南卫视高清,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/947472502$订阅源
 海南卫视高清,http://hainan.lbds.us.ci/?id=13$订阅源
 海南卫视高清,http://nas.hssvm.com:8888/udp/225.1.2.82:5002$订阅源
+海南卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226465/index.m3u8$订阅源
+深圳卫视4K,http://sagrad.org:8181/3m1080p/szws.m3u8$订阅源
+深圳卫视4K,http://61.138.99.166:10080/hls/76/index.m3u8$订阅源
 深圳卫视高清,http://iptv.huuc.edu.cn/hls/szhd.m3u8$订阅源
 深圳卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225728/index.m3u8$订阅源
 深圳卫视高清,http://php.jdshipin.com/TVOD/hnyd.php?id=200000001898/460000089800010068$订阅源
@@ -1853,7 +1841,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 湖北卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225729/index.m3u8$订阅源
 湖北卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226952/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EREB40lnZnCEwjRy7LZuhIQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 湖北卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb11]/wh7f454c46tw3059146177_-1525708880/ott.mobaibox.com/PLTV/3/224/3221227479/index.m3u8?icpid=3&RTS=1668597853&from=40&popid=40&hms_devid=2110&prioritypopid=40&vqe=3$订阅源
-湖北卫视高清,http://t.061899.xyz/tl/tl.php?id=hubws$订阅源
 湖北卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001027/index.m3u8$订阅源
 湖北卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8$订阅源
 湖北卫视高清,http://api.kkitv.itv888.cn:8080/hls/qwummpaoaq/index.m3u8$订阅源
@@ -1864,10 +1851,10 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 湖北卫视高清,http://www.huijie5421.cn:8800/rtp/239.49.8.8:9632$订阅源
 湖北卫视高清,http://0000505.xyz:8888/rtp/239.76.246.193:1234$订阅源
 湖北卫视高清,http://0000505.xyz:8888/rtp/239.76.253.193:9000$订阅源
+湖北卫视高清,http://a.xiongnas.top:8888/rtp/239.3.1.138:8044$订阅源
 湖南卫视4K,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226509/1.m3u8?zoneoffset=480&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%7E%7EV2.0%7EIGb_ib7rnBX9_sANRKq9sg%7EpK8OKM5JoJWWbLRyLfPcUMkwWZ90MzSI9S9PDltJsYzd0ZGcS3Tkh7syciNKJa-w60mDOdwtDyoNwCx9aRgzHNH9AUREV_qvNJtXHRPzYw0%7EExtInfo9bj61dxzlMXrsixrqcFYPg%3D%3D%3A20221022013542%2C915973%2C119.123.71.209%2C20221022013542%2C10000100000000050000000003873458%2C915973%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C10000100000000060000000007253514_0%2CEND&GuardEncType=2$订阅源
 湖南卫视4K,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001026/index.m3u8$订阅源
 湖南卫视4K,http://iptv.huuc.edu.cn/hls/hunanhd.m3u8$订阅源
-湖南卫视4K,http://t.061899.xyz/tl/tl.php?id=hunws$订阅源
 湖南卫视4K,https://zby.130519.xyz/PLTV/11/224/3221225726/index.m3u8$订阅源
 湖南卫视4K,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8$订阅源
 湖南卫视4K,https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=$订阅源
@@ -1879,10 +1866,10 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 湖南卫视4K,http://www.huijie5421.cn:8800/rtp/239.49.8.12:9418$订阅源
 湖南卫视4K,http://0000505.xyz:8888/rtp/239.76.245.115:1234$订阅源
 湖南卫视4K,http://0000505.xyz:8888/rtp/239.76.246.101:1234$订阅源
+湖南卫视4K,http://0000505.xyz:8888/rtp/239.76.252.115:9000$订阅源
 湖南卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226509/1.m3u8?zoneoffset=480&servicetype=1&icpid=&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%7E%7EV2.0%7EIGb_ib7rnBX9_sANRKq9sg%7EpK8OKM5JoJWWbLRyLfPcUMkwWZ90MzSI9S9PDltJsYzd0ZGcS3Tkh7syciNKJa-w60mDOdwtDyoNwCx9aRgzHNH9AUREV_qvNJtXHRPzYw0%7EExtInfo9bj61dxzlMXrsixrqcFYPg%3D%3D%3A20221022013542%2C915973%2C119.123.71.209%2C20221022013542%2C10000100000000050000000003873458%2C915973%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C10000100000000060000000007253514_0%2CEND&GuardEncType=2$订阅源
 湖南卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001026/index.m3u8$订阅源
 湖南卫视高清,http://iptv.huuc.edu.cn/hls/hunanhd.m3u8$订阅源
-湖南卫视高清,http://t.061899.xyz/tl/tl.php?id=hunws$订阅源
 湖南卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225726/index.m3u8$订阅源
 湖南卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8$订阅源
 湖南卫视高清,https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=$订阅源
@@ -1894,10 +1881,10 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 湖南卫视高清,http://www.huijie5421.cn:8800/rtp/239.49.8.12:9418$订阅源
 湖南卫视高清,http://0000505.xyz:8888/rtp/239.76.245.115:1234$订阅源
 湖南卫视高清,http://0000505.xyz:8888/rtp/239.76.246.101:1234$订阅源
+湖南卫视高清,http://0000505.xyz:8888/rtp/239.76.252.115:9000$订阅源
 甘肃卫视高清,https://zby.130519.xyz/PLTV/11/224/3221226090/index.m3u8$订阅源
 甘肃卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227020/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Err-CLugPnTcUinEM8JeySg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 甘肃卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb1a]/wh7f454c46tw1400573680_-1979013462/ott.mobaibox.com/PLTV/3/224/3221227568/index.m3u8?icpid=3&RTS=1668600490&from=40&popid=40&hms_devid=2116&prioritypopid=40&vqe=3$订阅源
-甘肃卫视高清,http://t.061899.xyz/tl/tl.php?id=gsws$订阅源
 甘肃卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001298/index.m3u8$订阅源
 甘肃卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8$订阅源
 甘肃卫视高清,https://iptv.catvod.com/catvod.php?id=gsws$订阅源
@@ -1909,18 +1896,16 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 翡翠台4K,http://r.jdshipin.com/n90gt$订阅源
 翡翠台4K,http://r.jdshipin.com/qClQf$订阅源
 翡翠台4K,http://r.jdshipin.com/62WM7$订阅源
-翡翠台4K,https://cdn.qd.je/163189/fct4k$订阅源
 翡翠台 4K,http://cdn6.163189.xyz/163189/fct4k$订阅源
 翡翠台 4K,http://r.jdshipin.com/n90gt$订阅源
 翡翠台 4K,http://r.jdshipin.com/qClQf$订阅源
 翡翠台 4K,http://r.jdshipin.com/62WM7$订阅源
-翡翠台 4K,https://cdn.qd.je/163189/fct4k$订阅源
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8$订阅源
+苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8$订阅源
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8$订阅源
 苏州4k,https://stream1.freetv.fun/su-zhou-xin-wen-zong-he-13.m3u8$订阅源
 西藏卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227033/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EdeTB7OZ9G_VNJk5C3t96fQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 西藏卫视高清,https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8$订阅源
-西藏卫视高清,http://t.061899.xyz/tl/tl.php?id=xzws$订阅源
 西藏卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001072/index.m3u8$订阅源
 西藏卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8$订阅源
 西藏卫视高清,https://iptv.catvod.com/catvod.php?id=xzws$订阅源
@@ -1930,7 +1915,6 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 西藏卫视高清,http://nas.hssvm.com:8888/udp/225.1.1.51:5002$订阅源
 贵州卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227012/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EnqBF03rFwPucF8ODtWxLQQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 贵州卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb08]/wh7f454c46tw2087544744_109645303/ott.mobaibox.com/PLTV/3/224/3221228136/index.m3u8?icpid=3&RTS=1669700688&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3$订阅源
-贵州卫视高清,http://t.061899.xyz/tl/tl.php?id=gzws$订阅源
 贵州卫视高清,https://zby.130519.xyz/PLTV/11/224/3221226173/index.m3u8$订阅源
 贵州卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001184/index.m3u8$订阅源
 贵州卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8$订阅源
@@ -1943,10 +1927,10 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 贵州卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/yinhe/88888888/224/3221226474/index.m3u8$订阅源
 贵州卫视高清,http://[2409:8087:1a01:df::4030]:80/TVOD/88888888/224/3221225974/main.m3u8$订阅源
 贵州卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/1.m3u8?icpid=88888888&from=1&hms_devid=1012&vqe=3$订阅源
+贵州卫视高清,http://[2409:8087:1a01:df::4077]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/1.m3u8$订阅源
 辽宁卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226966/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E6qJH8Fd-zgCGx3P-Ce86cA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 辽宁卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb16]/wh7f454c46tw3102310989_-1844874138/ott.mobaibox.com/PLTV/3/224/3221227485/index.m3u8?icpid=3&RTS=1668597896&from=40&popid=40&hms_devid=2114&prioritypopid=40&vqe=3$订阅源
 辽宁卫视高清,http://iptv.huuc.edu.cn/hls/lnhd.m3u8$订阅源
-辽宁卫视高清,http://t.061899.xyz/tl/tl.php?id=lnws$订阅源
 辽宁卫视高清,https://zby.130519.xyz/PLTV/11/224/3221225747/index.m3u8$订阅源
 辽宁卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001035/index.m3u8$订阅源
 辽宁卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8$订阅源
@@ -1958,11 +1942,11 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 辽宁卫视高清,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/ysp.js/lnws$订阅源
 辽宁卫视高清,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/630291707$订阅源
 辽宁卫视高清,http://nas.hssvm.com:8888/udp/225.1.1.154:5002$订阅源
+辽宁卫视高清,http://[2409:8087:1a01:df::4077]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226254/index.m3u8$订阅源
 重庆卫视高清,http://iptv.huuc.edu.cn/hls/cqhd.m3u8$订阅源
 重庆卫视高清,https://zby.130519.xyz/PLTV/11/224/3221226171/index.m3u8$订阅源
 重庆卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226963/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EjTXsJprEx2nE38tdvu5lhA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 重庆卫视高清,http://[2409:8087:2001:20:2800:0:df6e:eb09]/wh7f454c46tw2787424866_142914197/ott.mobaibox.com/PLTV/3/224/3221228133/index.m3u8?icpid=3&RTS=1669701388&from=40&popid=40&hms_devid=2037&prioritypopid=40&vqe=3$订阅源
-重庆卫视高清,http://t.061899.xyz/tl/tl.php?id=cqws$订阅源
 重庆卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001129/index.m3u8$订阅源
 重庆卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8$订阅源
 重庆卫视高清,http://api.kkitv.itv888.cn:8080/hls/ogh3s6tbw6/index.m3u8$订阅源
@@ -1973,23 +1957,23 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 重庆卫视高清,https://raw.githubusercontent.com/adminouyang/jy/refs/heads/main/migu/migu.js/738910914$订阅源
 重庆卫视高清,http://nas.hssvm.com:8888/udp/225.1.1.155:5002$订阅源
 重庆卫视高清,http://[2409:8087:1a01:df::4077]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/8/3221226409/index.m3u8$订阅源
+重庆卫视高清,http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8$订阅源
 金鹰纪实高清,http://iptv.huuc.edu.cn/hls/gedocu.m3u8$订阅源
 金鹰纪实高清,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226667/1.m3u8$订阅源
 金鹰纪实高清,https://hls-gateway.vpstv.net/streams/708834.m3u8$订阅源
 金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-35.m3u8$订阅源
 金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-22.ctv$订阅源
 金鹰纪实高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001230/index.m3u8$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-9.m3u8$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-30.m3u8$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-10.ctv$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-7.ctv$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-24.m3u8$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-13.ctv$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-1.ctv$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-29.m3u8$订阅源
-金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-gao-qing-3.m3u8$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-2.ctv$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-11.m3u8$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-21.ctv$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-32.ctv$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-41.m3u8$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/ipv6-jin-ying-ji-shi-20.m3u8$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-24.ctv$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-20.ctv$订阅源
+金鹰纪实高清,https://stream1.freetv.fun/jin-ying-ji-shi-6.m3u8$订阅源
 陕西卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226999/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EsGLKaSqf0wDZMbAjeQtfyw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
-陕西卫视高清,http://t.061899.xyz/tl/tl.php?id=sxws$订阅源
 陕西卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001067/index.m3u8$订阅源
 陕西卫视高清,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8$订阅源
 陕西卫视高清,https://iptv.catvod.com/catvod.php?id=sxws$订阅源
@@ -2003,6 +1987,7 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 陕西卫视高清,https://www.freetv.top/migu/738910838.m3u8?migutoken=79aa328d259730c69550d444c628a5ca440ea707bc0d50d47fee796a3c6976b06c8f90ab53b8059b3098b41c4471f2c8dd889fdcb6575e9e96ae871f060ecbe16267b37a5a16fa4d84812713af$订阅源
 陕西卫视高清,https://www.freetv.top/migu/738910838.m3u8?migutoken=3899cd1daaa04f812c6d4b13126e3c00ad177635abc5559f1b596e814ff8eb3d745e7bd40b881206a2852a5ed041ca424112cf1d9b385c72ea9de42c8d86f45227af0f51a8b4f4c18a038a8e6d$订阅源
 陕西卫视高清,https://www.freetv.top/migu/738910838.m3u8?migutoken=35df06ac83a8fe0b0d98f96b8dbf5821d2a57fbd279c10148f5eb543353c48d828c15e639a63919e023774c69fac3a6f5a2bbfd1ee773d77c0dc154b9acd0c77e84c99627dd15f852e56ab3281$订阅源
+陕西卫视高清,https://www.freetv.top/migu/738910838.m3u8?migutoken=3d2992ea78cf0d16e27303f2161b886b2f53f2772c9048d2cf024f810a7a6007aa15c432ba27023ed9ebdf2d93f5d4510ba233d9e8a9a429cc12bc2fb6a40c03bfa415dc27c8f998eec1905302$订阅源
 黑龙江卫视高清,http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226965/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E7UiKL56-L86ihmTWaZ6csw%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND$订阅源
 黑龙江卫视高清,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001031/index.m3u8$订阅源
 黑龙江卫视高清,http://iptv.huuc.edu.cn/hls/hljhd.m3u8$订阅源
@@ -2026,9 +2011,8 @@ CHC高清电影,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch0000009099000
 ☘️地方频道,#genre#
 Astro 欢喜台,http://php.jdshipin.com/smt.php?id=Huahee$订阅源
 Astro欢喜台,http://php.jdshipin.com/smt.php?id=Huahee$订阅源
-tvN,https://stream1.freetv.fun/tvn-3.m3u8$订阅源
 TVN,https://stream1.freetv.fun/tvn-3.m3u8$订阅源
-七彩戏剧,http://t.061899.xyz/tl/tl.php?id=qcxj$订阅源
+tvN,https://stream1.freetv.fun/tvn-3.m3u8$订阅源
 七彩戏剧,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001308/index.m3u8$订阅源
 七彩戏剧,http://nas.hssvm.com:8888/udp/225.1.1.86:5002$订阅源
 云霄综合,http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian$订阅源
@@ -2049,13 +2033,13 @@ TVN,https://stream1.freetv.fun/tvn-3.m3u8$订阅源
 哈哈炫动,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001232/index.m3u8$订阅源
 哈哈炫动,https://zby.130519.xyz/PLTV/11/224/3221226175/index.m3u8$订阅源
 哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-1.m3u8$订阅源
-哈哈炫动,https://stream1.freetv.fun/ipv6-ha-ha-xuan-dong-8.m3u8$订阅源
-哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-31.m3u8$订阅源
 哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-25.m3u8$订阅源
 哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-13.m3u8$订阅源
-哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-16.m3u8$订阅源
+哈哈炫动,https://stream1.freetv.fun/ipv6-ha-ha-xuan-dong-10.m3u8$订阅源
+哈哈炫动,https://stream1.freetv.fun/ipv6-ha-ha-xuan-dong-1.m3u8$订阅源
+哈哈炫动,https://ysp.lml1971.ccwu.cc/sh_hahaxuandong/playlist.m3u8$订阅源
+哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-31.m3u8$订阅源
 哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-7.m3u8$订阅源
-哈哈炫动,https://stream1.freetv.fun/ha-ha-xuan-dong-19.m3u8$订阅源
 宜阳综合,http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227059/index.m3u8$订阅源
 崇明电视台,https://pili-live-hls.wdit.com.cn/wditlive/c038f4fafbdf4f97ba74c74ad67259b931ee.m3u8$订阅源
 平泉综合,https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8$订阅源
@@ -2073,7 +2057,6 @@ TVN,https://stream1.freetv.fun/tvn-3.m3u8$订阅源
 精灵宝可梦,https://live.metshop.top/huya/23749096$订阅源
 茶,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002305/index.m3u8/?virtualDomain=yinhe.live_hls.zte.com$订阅源
 荥经综合,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8$订阅源
-荥经综合,https://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8$订阅源
 营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8$订阅源
 营山电视台,http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd$订阅源
 金色学堂,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001194/index.m3u8$订阅源
@@ -2083,22 +2066,22 @@ TVN,https://stream1.freetv.fun/tvn-3.m3u8$订阅源
 钱江都市,https://t.freetv.fun/live/zhe-jiang-qian-jiang-du-shi-3.m3u8$订阅源
 钱江都市,http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8$订阅源
 钱江都市,http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8$订阅源
-钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-3.ctv$订阅源
-钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-4.ctv$订阅源
-钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-1.m3u8$订阅源
 钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-2.m3u8$订阅源
 钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-5.ctv$订阅源
+钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-1.m3u8$订阅源
+钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-3.ctv$订阅源
 钱江都市,https://stream1.freetv.fun/bf079ada709563bdd095159c02dfb5afb53c24e643b73f987100b9d25e9c8f41.m3u8$订阅源
-钱江都市,https://stream1.freetv.fun/qian-jiang-du-shi-2.m3u8$订阅源
+钱江都市,https://stream1.freetv.fun/zhe-jiang-qian-jiang-du-shi-4.ctv$订阅源
 钱江都市,https://ysp.lml1971.ccwu.cc/zj_qianjiangdushi/playlist.m3u8$订阅源
 钱江都市,https://stream1.freetv.fun/qian-jiang-du-shi-1.m3u8$订阅源
+钱江都市,https://stream1.freetv.fun/qian-jiang-du-shi-2.m3u8$订阅源
 长白朝语,http://hplayer1.juyun.tv:80/camera/11344136.m3u8$订阅源
 鬼吹灯之精绝古城,https://live.metshop.top/huya/11352871$订阅源
+龙华偶像,https://cdn8.163189.xyz/live/lhox/stream.m3u8$订阅源
 龙华戏剧,https://cdn8.163189.xyz/live/lhxj/stream.m3u8$订阅源
-龙华戏剧,https://cdn.qd.je/163189/lhxj$订阅源
 龙华戏剧,https://cdn.qd.je/163189.php?id=lhxj$订阅源
-龙华戏剧,https://8.fast.hidns.vip/163189/lhxj$订阅源
+龙华戏剧,https://cdn.qd.je/163189/lhxj$订阅源
 龙华戏剧,https://epg.pw/stream/cf908cfdb24cc4a8297f6f7fd955ca7ef3579e892600280fde9cdcfcffb4e481.m3u8$订阅源
+龙华戏剧,https://8.fast.hidns.vip/163189/lhxj$订阅源
 龙华日韩,https://cdn8.163189.xyz/live/lhrh/stream.m3u8$订阅源
 龙华洋片,https://cdn8.163189.xyz/live/lhyp/stream.m3u8$订阅源
-龙华经典,https://cdn8.163189.xyz/live/lhjd/stream.m3u8$订阅源
